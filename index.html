@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="th" data-mode="view" data-int="0"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Re-architecting HR for 2027 · เทรนด์ HR + แนวทางปรับ ใน 2 ชั่วโมง</title>
+<meta name="claude:search" content="Interactive breakdown of the 2-hour SCGP People Caring session 'Re-architecting HR for 2027' (22 Dec 2026): WEF Future of Jobs 2025 vs 2027 trend exhibits with plain-Thai adaptation guidance, the committed 120-minute run of show, audience lens and time simulator, call-brief mode, 6 pillars, 4-phase plan and 17 SCGP items to verify. Text is editable; export to HTML or PDF.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Thai:wght@400;500;600&amp;family=Noto+Serif:wght@600&amp;family=Noto+Serif+Thai:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f2ede3;--paper-2:#e8e1d2;--card:#f8f5ee;--ink:#17150f;--ink-2:#3d3930;--rule:#d5cbb7;--red:#c4361c;--red-deep:#9e2a15;--red-soft:#f3dbd1;--night:#14130f;--on-night:#efe9dc;--on-night-mute:#a69f90;
+  --serif:"Noto Serif","Noto Serif Thai",serif;--sans:"IBM Plex Sans Thai",sans-serif;--mono:"IBM Plex Mono","IBM Plex Sans Thai",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-family:var(--sans);font-size:16px;line-height:1.65;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.25}
+em{font-style:normal;color:var(--red)}
+.dark em{color:#f2a48c}
+p{margin-bottom:.7em}
+button{font:inherit;cursor:pointer;color:inherit}
+.mono{font-family:var(--mono)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:50;background:var(--night);color:var(--on-night);border-bottom:1px solid #3a362d}
+.top .wrap{display:flex;align-items:center;gap:18px;height:52px}
+.brand{font-family:var(--mono);font-size:12px;color:var(--on-night-mute);white-space:nowrap}
+.brand b{color:#f2a48c;font-weight:500}
+.top nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.top nav a{font-size:13px;color:var(--on-night-mute);text-decoration:none;padding:6px 10px;white-space:nowrap;border-bottom:2px solid transparent}
+.top nav a:hover,.top nav a.on{color:var(--on-night);border-color:var(--red)}
+.tb{display:flex;gap:6px}
+.btn{border:1px solid #4a453a;background:transparent;color:var(--on-night);font-size:12.5px;padding:6px 11px;font-family:var(--mono)}
+.btn:hover{border-color:var(--red);color:#f2a48c}
+.btn.on{background:var(--red);border-color:var(--red);color:#fff}
+.btn[disabled]{opacity:.5;cursor:wait}
+
+/* hero */
+.hero{position:relative;background:var(--night);color:var(--on-night);overflow:hidden;min-height:min(86vh,760px);display:flex;align-items:center}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;right:-12%;top:-30%;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(196,54,28,.38),rgba(196,54,28,0) 62%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;padding-top:64px;padding-bottom:64px}
+.kick{font-family:var(--mono);font-size:12.5px;color:var(--red);letter-spacing:.02em;margin-bottom:10px}
+.dark .kick{color:#f2a48c}
+.hero h1{font-size:clamp(34px,6vw,68px);line-height:1.12;max-width:15em;margin:6px 0 18px}
+.hero .sub{font-family:var(--serif);font-size:clamp(17px,2.2vw,22px);color:#e9dfcf;max-width:34em;margin-bottom:34px;font-weight:600}
+.hs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #3a362d;max-width:880px}
+.hs>div{padding:16px 18px 0 0}
+.hs>div+div{padding-left:18px;border-left:1px solid #3a362d}
+.big{font-family:var(--serif);font-weight:700;font-size:clamp(32px,5vw,56px);line-height:1;color:var(--on-night)}
+.hs p{font-size:14px;color:#d9d1c1;margin:8px 0 4px;line-height:1.5}
+.hs small{font-family:var(--mono);font-size:11px;color:var(--on-night-mute);display:block;line-height:1.4}
+.scrollhint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);font-family:var(--mono);font-size:11px;color:var(--on-night-mute);z-index:2}
+
+/* sections */
+section.pg{padding:76px 0}
+section.pg.alt{background:var(--card)}
+section.pg.dark{background:var(--night);color:var(--on-night)}
+.sh{margin-bottom:34px;max-width:46em}
+.sh h2{font-size:clamp(26px,3.6vw,40px);margin-bottom:10px}
+.sh .lead{font-size:17.5px;color:var(--ink-2)}
+.dark .sh .lead{color:#d9d1c1}
+.note{font-size:13.5px;color:var(--ink-2);border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:14px 0;max-width:46em}
+.dark .note{color:#d9d1c1}
+
+/* chain */
+.chain{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;position:relative;margin-top:10px}
+.chain::before{content:"";position:absolute;left:5%;right:5%;top:22px;height:1.5px;background:var(--red)}
+.chain button{position:relative;text-align:left;background:transparent;border:0;padding:0}
+.chain i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--card);border:1.5px solid var(--red);font-style:normal;font-family:var(--serif);font-size:20px;color:var(--red);margin-bottom:12px;position:relative;transition:.2s}
+.chain button:hover i,.chain button.on i{background:var(--red);color:#fff}
+.chain b{font-family:var(--serif);font-size:17px;display:block;line-height:1.3;margin-bottom:4px}
+.chain .kn{font-family:var(--serif);font-size:26px;color:var(--red);font-weight:700;display:block;line-height:1.1}
+.chain p{font-size:13.5px;line-height:1.5;color:var(--ink-2);margin:4px 0 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:30px}
+.three>div{border-top:2px solid var(--ink);padding-top:12px}
+.three span{font-family:var(--mono);font-size:12px;color:var(--red)}
+.three p{font-size:15.5px;margin-top:4px}
+
+/* exhibits */
+.ex{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;padding:40px 0;border-top:1px solid #3a362d;align-items:start}
+.ex:first-of-type{border-top:0;padding-top:6px}
+.ex .tag{font-family:var(--mono);font-size:12px;color:#f2a48c}
+.ex h3{font-size:clamp(22px,2.7vw,30px);margin:6px 0 10px}
+.ex .hd{font-size:15.5px;color:#d9d1c1}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:150px 1fr 56px;gap:12px;align-items:center;font-size:14px}
+.bar .l{line-height:1.35;color:var(--on-night)}
+.bar .t{height:22px;background:#26231c;position:relative}
+.bar .t i{position:absolute;left:0;top:0;bottom:0;background:var(--red);width:0;display:block}
+.bar .t i.mute{background:#6e675a}
+.bar .t i.soft{background:var(--on-night)}
+.bar .v{font-family:var(--mono);font-size:14px;text-align:right;color:var(--on-night)}
+.bar.hl .l{color:#f2a48c}
+.cap{font-family:var(--mono);font-size:11.5px;color:var(--on-night-mute);margin-top:12px;line-height:1.5}
+.adapt{background:var(--paper);color:var(--ink);padding:18px 20px;border-top:3px solid var(--red)}
+.adapt h4{font-size:15px;margin-bottom:8px;color:var(--red-deep)}
+.adapt ul{list-style:none}
+.adapt li{font-size:14.5px;line-height:1.55;padding:5px 0 5px 20px;position:relative;border-bottom:1px dotted var(--rule)}
+.adapt li:last-child{border-bottom:0}
+.adapt li::before{content:"→";position:absolute;left:0;color:var(--red)}
+.adapt .flag{margin-top:10px}
+.flag{font-family:var(--mono);font-size:11.5px;color:var(--red-deep);background:var(--red-soft);padding:3px 8px;display:inline-block;line-height:1.5}
+.warnbox{font-size:13px;margin-top:12px;color:var(--on-night-mute);line-height:1.55}
+
+/* explorer */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{border:1px solid var(--ink);background:transparent;padding:7px 14px;font-size:14px;color:var(--ink)}
+.chip:hover{background:var(--paper-2)}
+.chip.on{background:var(--ink);color:var(--on-night)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--rule);padding:18px 18px 16px;display:flex;flex-direction:column}
+.alt .card{background:var(--paper)}
+.card[hidden]{display:none}
+.card .st{font-family:var(--mono);font-size:11px;color:var(--red);margin-bottom:6px}
+.card .n{font-family:var(--serif);font-weight:700;font-size:34px;line-height:1.1}
+.card .tx{font-size:14.5px;line-height:1.55;margin:8px 0 10px;color:var(--ink-2)}
+.card .src{font-family:var(--mono);font-size:11px;color:var(--ink-2);margin-top:auto;padding-top:8px;border-top:1px dotted var(--rule);line-height:1.45}
+.card details{margin-top:6px}
+.card summary{cursor:pointer;font-size:13.5px;color:var(--red-deep);font-weight:600;list-style:none;padding:4px 0}
+.card summary::-webkit-details-marker{display:none}
+.card summary::before{content:"+ ";font-family:var(--mono)}
+.card details[open] summary::before{content:"– "}
+.card details p{font-size:14px;background:var(--red-soft);padding:9px 11px;margin:4px 0 6px;line-height:1.55}
+.gr{font-family:var(--mono);color:var(--red)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink-2);margin-bottom:18px;font-family:var(--mono)}
+
+/* run of show */
+.tlbar{display:flex;height:54px;margin:4px 0 8px;gap:2px}
+.tlbar button{border:0;color:#fff;font-family:var(--mono);font-size:12px;position:relative;padding:0 4px;overflow:hidden;white-space:nowrap;background:var(--ink-2)}
+.tlbar button.s{background:var(--red)}
+.tlbar button.s3{background:var(--red-deep)}
+.tlbar button.k{background:#8a8272}
+.tlbar button.on{outline:3px solid var(--ink);outline-offset:2px;z-index:2}
+.ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--ink-2);margin-bottom:22px}
+.detail{display:none;grid-template-columns:230px 1fr 1fr;gap:28px;background:var(--card);border:1px solid var(--rule);padding:24px 26px}
+.detail.on{display:grid}
+.detail .tm{font-family:var(--mono);font-size:15px;color:var(--red-deep)}
+.detail .tm small{display:block;color:var(--ink-2);font-size:12px;margin-top:2px}
+.detail h3{font-size:22px;margin:6px 0 6px}
+.detail .act{display:inline-block;background:var(--ink);color:var(--on-night);font-size:13px;padding:3px 10px;margin-top:6px}
+.detail h4{font-size:15px;margin-bottom:6px}
+.detail ul{list-style:none}
+.detail li{font-size:14.5px;line-height:1.55;padding:3px 0 3px 16px;position:relative}
+.detail li::before{content:"–";position:absolute;left:0;color:var(--red)}
+.detail .qb{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:16px}
+.detail .qb h4{color:var(--red-deep)}
+.detail .qb ol{margin-left:22px}
+.detail .qb li{padding:4px 0 4px 4px;position:static;font-size:15px;line-height:1.6}
+.detail .qb li::before{content:none}
+.detail .qb li::after{content:attr(data-t);font-family:var(--mono);font-size:11px;color:var(--red-deep);border:1px solid var(--rule);padding:0 7px;margin-left:8px;white-space:nowrap;vertical-align:1px;background:var(--paper)}
+.aud{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:24px 0 14px}
+.aud b{font-family:var(--mono);font-size:12.5px;font-weight:500;color:var(--ink-2)}
+.av{display:none}
+.av.on{display:block}
+.guide{background:var(--red-soft);padding:12px 14px;margin-top:10px;font-size:14.5px;line-height:1.55}
+.guide .gl{font-family:var(--mono);font-size:11.5px;color:var(--red-deep);display:block;margin-bottom:2px}
+
+/* simulator */
+.sim{display:grid;grid-template-columns:1fr 1.25fr;gap:30px;margin-top:38px}
+.sim .ctl{background:var(--card);border:1px solid var(--rule);padding:22px}
+.sim label{display:flex;justify-content:space-between;font-size:14.5px;margin:12px 0 4px;gap:10px}
+.sim input[type=range]{width:100%;accent-color:var(--red)}
+.sim .tg{display:grid;gap:6px;margin-top:10px}
+.sim .tg label{margin:0;justify-content:flex-start;align-items:center;font-size:14px;gap:8px}
+.sim .tg input{accent-color:var(--red);width:17px;height:17px}
+table{width:100%;border-collapse:collapse}
+.stbl th{font-family:var(--mono);font-size:12px;font-weight:500;color:var(--ink-2);text-align:left;padding:0 8px 8px 0;border-bottom:2px solid var(--ink)}
+.stbl td{padding:9px 8px 9px 0;border-bottom:1px solid var(--rule);font-size:14.5px;vertical-align:top}
+.stbl td.m{font-family:var(--mono);font-size:13.5px;color:var(--red-deep);white-space:nowrap}
+.stbl tr.cut td{background:var(--red-soft)}
+.verdict{margin-top:14px;font-size:15.5px;font-weight:600;padding:12px 14px;background:var(--ink);color:var(--on-night)}
+.verdict.bad{background:var(--red);color:#fff}
+.mini{border:1px solid var(--ink);background:transparent;font-size:13px;padding:6px 12px;margin-top:10px}
+.mini:hover{background:var(--paper-2)}
+
+/* call mode */
+.callgrid{display:grid;grid-template-columns:1.4fr 1fr;gap:30px}
+.stage{background:#1d1b15;border:1px solid #3a362d;padding:30px 32px;min-height:360px;position:relative}
+.stage .pn{font-family:var(--mono);font-size:12px;color:var(--on-night-mute)}
+.stage h3{font-size:clamp(22px,3vw,32px);margin:12px 0 14px;color:var(--on-night)}
+.stage .bn{font-family:var(--serif);font-weight:700;font-size:clamp(46px,8vw,92px);line-height:1;color:#f2a48c;margin:6px 0}
+.stage p{font-size:16px;color:#d9d1c1}
+.stage .nav{display:flex;gap:8px;margin-top:20px}
+.timer{font-family:var(--mono);font-size:30px;color:var(--on-night);margin:6px 0 4px}
+.panel{background:#1d1b15;border:1px solid #3a362d;padding:22px 24px}
+.panel h4{font-size:16px;margin-bottom:8px;color:var(--on-night)}
+.qs{list-style:none}
+.qs li{padding:9px 0 9px 0;border-bottom:1px dotted #3a362d;font-size:14.5px}
+.qs label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.qs input{accent-color:var(--red);margin-top:6px;width:17px;height:17px;flex:none}
+.qs input:checked+span{color:var(--on-night-mute);text-decoration:line-through}
+.dark .btn{border-color:#4a453a}
+
+/* pillars */
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.pil{background:var(--card);border:1px solid var(--rule);padding:22px 22px 18px}
+.pil .pn{font-family:var(--mono);font-size:12px;color:var(--red)}
+.pil h3{font-size:19px;margin:4px 0 6px;line-height:1.3}
+.pil .sb{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
+.pil dl{display:grid;grid-template-columns:78px 1fr;gap:5px 12px;font-size:13.5px;line-height:1.5}
+.pil dt{font-family:var(--mono);font-size:11px;color:var(--ink-2);padding-top:2px}
+.nodes{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
+.nodes span{font-family:var(--mono);font-size:11px;border:1px solid var(--rule);padding:1px 6px;color:var(--ink-2)}
+.tpl{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+.tpl>div{border-top:2px solid var(--ink);padding-top:10px}
+.tpl h4{font-size:16px;margin-bottom:6px}
+.tpl ul{list-style:none}
+.tpl li{font-size:14px;padding:4px 0 4px 22px;position:relative;line-height:1.5}
+.tpl li::before{content:"☐";position:absolute;left:0;color:var(--red)}
+.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:20px;border-top:3px solid var(--red)}
+.phases>div{padding:14px 16px 6px 0}
+.phases>div+div{padding-left:16px;border-left:1px solid var(--rule)}
+.phases .pt{font-family:var(--mono);font-size:12px;color:var(--red-deep)}
+.phases h4{font-size:16px;margin:4px 0 6px}
+.phases li{font-size:13.5px;line-height:1.5;margin-left:16px;margin-bottom:4px}
+
+/* verify */
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.vl{list-style:none}
+.vl li{padding:9px 0;border-bottom:1px solid var(--rule);font-size:14.5px;line-height:1.55}
+.vl .ft{font-family:var(--mono);font-size:11.5px;color:var(--red-deep);display:block}
+.chk{display:grid;grid-template-columns:1fr;gap:0}
+.chk label{display:grid;grid-template-columns:22px 52px 1fr;gap:8px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px;cursor:pointer;align-items:start;line-height:1.5}
+.chk input{accent-color:var(--red);width:16px;height:16px;margin-top:4px}
+.chk code{font-family:var(--mono);font-size:12px;color:var(--red-deep);padding-top:2px}
+.chk input:checked~span{color:var(--ink-2)}
+.prog{font-family:var(--mono);font-size:13px;margin:6px 0 10px;color:var(--red-deep)}
+
+footer{background:var(--night);color:var(--on-night-mute);padding:40px 0 60px;font-size:13px;line-height:1.7}
+footer h4{color:var(--on-night);font-size:15px;margin-bottom:8px}
+footer a{color:#f2a48c}
+
+/* edit + toast */
+.ebar{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:80;background:var(--ink);color:var(--on-night);display:flex;gap:10px;align-items:center;padding:10px 14px;font-size:13.5px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.ebar button{border:1px solid #4a453a;background:transparent;color:var(--on-night);padding:5px 12px;font-size:13px}
+.ebar button:hover{border-color:var(--red)}
+.toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:var(--red);color:#fff;padding:9px 16px;font-size:14px;z-index:90;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+body.editing .ed{outline:1px dashed var(--red);outline-offset:2px;cursor:text}
+body.editing .ed:focus{outline:2px solid var(--red);background:rgba(196,54,28,.08)}
+body.exporting .rv{opacity:1!important;transform:none!important}
+body.exporting .scrollhint{display:none}
+
+@media (max-width:980px){
+  .chain{grid-template-columns:1fr;gap:20px}.chain::before{display:none}
+  .three,.hs,.vg,.callgrid,.sim,.ex,.pgrid,.tpl{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}.phases{grid-template-columns:1fr 1fr}
+  .detail{grid-template-columns:1fr}.hs>div+div{border-left:0;padding-left:0}
+  .brand{display:none}
+}
+@media (max-width:620px){.grid,.phases{grid-template-columns:1fr}.bar{grid-template-columns:110px 1fr 48px}.wrap{padding:0 18px}.tb .btn{padding:6px 8px}}
+.detail .tipb{grid-column:1/-1;border:1px dashed var(--red);background:var(--red-soft);padding:12px 16px}
+.detail .tipb h4{color:var(--red-deep);margin-bottom:4px}
+.detail .tipb p{font-size:14.5px;line-height:1.65;margin:0}
+.xp{position:fixed;inset:0;z-index:90;background:rgba(20,19,15,.55);display:flex;align-items:center;justify-content:center;padding:20px}
+.xp .bx{background:var(--card);color:var(--ink);border:1px solid var(--ink);max-width:540px;width:100%;padding:24px 26px;box-shadow:0 20px 60px rgba(0,0,0,.35);max-height:92vh;overflow:auto}
+.xp h3{font-size:22px;margin:0 0 8px}
+.xp .nt{font-size:14.5px;color:var(--ink-2);line-height:1.7;margin:0 0 12px}
+.xp .nt b{color:var(--red-deep)}
+.xp label{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.55;padding:5px 0;cursor:pointer}
+.xp label input{margin-top:5px;accent-color:var(--red)}
+.xp .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.xp .row button{padding:10px 16px;font-size:14.5px;border:1px solid var(--ink);background:transparent;color:var(--ink);font-family:inherit;cursor:pointer}
+.xp .row button:hover{border-color:var(--red)}
+.xp .row button.pri{background:var(--red);border-color:var(--red);color:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body class="">
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><b>R4E</b> · HR 2027 · 120 นาที</div>
+    <nav id="nav">
+      <a href="#big">ภาพใหญ่</a><a href="#wow">ภาพ Wow</a><a href="#explorer">คลังเทรนด์</a><a href="#ros">120 นาที</a><a href="#call">โหมดคอลบรีฟ</a><a href="#pillars">6 เสาหลัก</a>
+    </nav>
+    <div class="tb">
+      
+      <button class="btn" id="bPdf" type="button">PDF</button>
+      
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero dark pg" id="top" style="padding:0">
+  <canvas id="flow" aria-hidden="true" width="1280" height="760"></canvas>
+  <div class="wrap">
+    <div class="kick rv" data-g="">SCGP People Caring · 22 ธ.ค. 2569 · 14:30–16:30 น. · SCG บางซื่อ · ~100 ท่าน</div>
+    <h1 class="rv" data-g="">งานไม่ได้หาย แต่<em>งานกำลังถูกรื้อ</em> แล้ว HR จะรื้อทันไหม</h1>
+    <p class="sub rv" data-g="">เนื้อหา 2 ชั่วโมงแบบอ่านง่าย: เทรนด์ HR ที่น่าตกใจ และสิ่งที่ปรับได้ทันทีในแต่ละช่วง</p>
+    <div class="hs rv" data-g="">
+      <div><span class="big" data-count="89" data-pre="+" data-suf=" ล้าน">+89 ล้าน</span><p class="">ตำแหน่งงานสุทธิที่คาดว่าเพิ่มภายในปี 2032 (สร้างใหม่ 217 ล้าน ทดแทน 128 ล้าน)</p><small>WEF Future of Jobs 2027 · หน้า 6–7</small></div>
+      <div><span class="big" data-count="26" data-suf="%">26%</span><p class="">ของนายจ้างที่มองว่า "รื้อโครงสร้างงานและบทบาท" คือหัวใจของกลยุทธ์ผลิตภาพ AI ส่วนใหญ่ยังเน้นอบรมใช้เครื่องมือ (44%)</p><small>WEF 2027 · หน้า 98–99</small></div>
+      <div><span class="big" data-count="29" data-suf="%">29%</span><p class="">เท่านั้นที่ลงมือป้องกันทักษะพนักงานเสื่อมจากการพึ่ง AI ครึ่งหนึ่ง (53%) แค่เฝ้าดู</p><small>WEF 2027 · Figure 5.14</small></div>
+    </div>
+  </div>
+  <div class="scrollhint">เลื่อนลง ↓</div>
+</section>
+
+
+<section class="pg" id="big">
+  <div class="wrap">
+    <div class="sh rv" data-g="">
+      <div class="kick">ภาพใหญ่ใน 1 นาที</div>
+      <h2 class="">เรื่องเดียวกัน <em>เล่าเป็น 5 ช่วง</em></h2>
+      <p class="lead">รายงาน WEF ฉบับ 2027 ไม่ได้บอกว่า AI ล้างงานสุทธิ แต่บอกว่าเนื้องานข้างในเปลี่ยนเร็ว (AI เข้าไปใช้ใน 79% ของตำแหน่งภายในปี 2032) ส่วนช่องโหว่ใหญ่ของ HR คือซื้อเครื่องมือก่อน แล้วยังไม่รื้อวิธีทำงาน คลิกแต่ละช่วงเพื่อดูเทรนด์ที่เกี่ยวข้อง</p>
+    </div>
+    <div class="three rv" data-g="">
+      <div><span>ภาพเดียวกัน</span><p class="">ภาษากลางของทั้งทีมว่าการเปลี่ยนแปลงครั้งนี้กระทบงาน HR ตรงไหน และไม่กระทบตรงไหน</p></div>
+      <div><span>วิธีคิดที่ใช้ได้ทันที</span><p class="">แยกงานของตำแหน่งตัวเองเป็น AI ทำ / ทำร่วมกัน / คนต้องทำเอง</p></div>
+      <div><span>จุดเริ่มใน 90 วัน</span><p class="">Checklist 1 หน้า "2027 HR Role Shift" สำหรับทีมใช้คุยต่อหลังจบงาน</p></div>
+    </div>
+    <div class="chain rv" data-g="" id="chain" data-render=""></div>
+    <p class="note">ลำดับ 5 ช่วงและเวลา เป็นไปตามข้อเสนอที่ส่ง SCGP แล้ว ไม่ได้เปลี่ยน ส่วนการจับคู่ "เทรนด์ WEF ↔ ช่วง" และข้อความ "แนวทางปรับ" เป็นข้อเสนอของผู้บรรยายเพิ่มเติม</p>
+  </div>
+</section>
+
+
+<section class="pg dark" id="wow">
+  <div class="wrap">
+    <div class="sh rv" data-g="">
+      <div class="kick">3 ภาพที่ควรโชว์ก่อน + 1 ภาพเสริมสำหรับ SCGP</div>
+      <h2 class="">ตัวเลขที่ทำให้ห้อง <em>เงียบไปครู่หนึ่ง</em></h2>
+      <p class="lead">คัดจากไฟล์ WEF 2025 vs 2027 ใช้ตัวเลขตามที่ปรากฏในไฟล์เท่านั้น แต่ละภาพมี "แนวทางปรับ" ที่ผู้ฟังหยิบไปทำได้ และมีภาพเสริมที่ปรับเลนส์เป็นโรงงานและอาเซียน</p>
+    </div>
+
+    <div class="ex rv" data-g="">
+      <div>
+        <div class="tag">ภาพที่ 1 · ช่วง 1 โลกเปลี่ยน</div>
+        <h3 class="">ไทยกำลังเปลี่ยนเร็วกว่าค่าเฉลี่ยโลก</h3>
+        <p class="hd">อัตราเปลี่ยนผ่านโครงสร้างตลาดงาน (churn) ของไทยกระโดดจาก 12% เป็น 27% เกินค่าเฉลี่ยโลกที่ 23% ในเวลาสองรอบรายงาน</p>
+        <div class="bars" style="margin-top:22px">
+          <div class="bar"><span class="l">ไทย 2025</span><span class="t"><i class="mute" data-w="12"></i></span><span class="v">12%</span></div>
+          <div class="bar hl"><span class="l">ไทย 2027</span><span class="t"><i data-w="27"></i></span><span class="v">27%</span></div>
+          <div class="bar"><span class="l">โลก 2027</span><span class="t"><i class="soft" data-w="23"></i></span><span class="v">23%</span></div>
+        </div>
+        <div class="cap">WEF FoJ 2025 หน้า 204–205 · FoJ 2027 หน้า 215–216 (Thailand Economy Profile) · ตัวชี้วัด "Labour-market churn"</div>
+        <div class="warnbox">เสริมจากไฟล์เดียวกัน: นายจ้างไทย 81% จัดข้อจำกัดด้านทุนมนุษย์เป็นระดับสูง/สูงมาก (โลก 71%) · ข้อจำกัดการลงทุนและเทคโนโลยีจากต่างชาติ 33% (โลก 13%)</div>
+      </div>
+      <div class="adapt">
+        <h4 class="">แนวทางปรับ (ภาษาง่าย)</h4>
+        <ul>
+          <li class="">บอกทีมตรง ๆ ว่า "ไทยไม่ได้ช้ากว่า" แรงกระแทกมาถึงเร็วกว่าที่คิด แล้วชวนทำแผนกำลังคนหลายฉากทัศน์ แทนแผนเส้นเดียว</li>
+          <li class="">ถามตัวเอง 1 ข้อ: ตำแหน่งที่ขาดคนที่สุดของเรา แก้ด้วย "จ้างเพิ่ม" ได้จริงไหม หรือต้อง "ออกแบบงานใหม่" ให้คนที่มีอยู่ทำได้มากขึ้น</li>
+          <li class="">ทำก่อน: ปรับเส้นทางเติบโต/เลื่อนตำแหน่งให้ชัด เพราะ HR ไทยยกให้เป็นเครื่องมือแก้ขาดคนอันดับ 1 (46%)</li>
+        </ul>
+        <div class="flag">ตัวเลขไทยปี 2025 ของข้อจำกัดทุนมนุษย์ (62%*) และลงทุนต่างชาติ (35%**) วัดคนละตัวชี้วัดกับปี 2027 · อย่าใช้เป็นแนวโน้ม</div>
+      </div>
+    </div>
+
+    <div class="ex rv" data-g="">
+      <div>
+        <div class="tag">ภาพที่ 2 · ช่วง 3 ออกแบบงานใหม่</div>
+        <h3 class="">ซื้อเครื่องมือก่อน รื้องานทีหลัง</h3>
+        <p class="hd">AI จะเข้าไปใช้ใน 79% ของตำแหน่งงาน แต่กลยุทธ์ที่นายจ้างเลือกยังกระจุกที่เครื่องมือ มีเพียง 1 ใน 4 ที่ถือว่า "รื้อโครงสร้างงาน" คือหัวใจ</p>
+        <div class="bars" style="margin-top:22px">
+          <div class="bar"><span class="l">อบรมใช้ AI ในงานประจำวัน</span><span class="t"><i class="mute" data-w="44" data-max="50"></i></span><span class="v">44%</span></div>
+          <div class="bar"><span class="l">เชื่อม AI กับระบบข้อมูล/ซอฟต์แวร์</span><span class="t"><i class="mute" data-w="42" data-max="50"></i></span><span class="v">42%</span></div>
+          <div class="bar"><span class="l">ทำ Automation งานเดิม</span><span class="t"><i class="mute" data-w="38" data-max="50"></i></span><span class="v">38%</span></div>
+          <div class="bar hl"><span class="l">รื้อโครงสร้างองค์กร เวิร์กโฟลว์ บทบาท</span><span class="t"><i data-w="26" data-max="50"></i></span><span class="v">26%</span></div>
+          <div class="bar"><span class="l">ปรับ KPI ผู้บริหารให้รับกับ AI</span><span class="t"><i class="soft" data-w="20" data-max="50"></i></span><span class="v">20%</span></div>
+        </div>
+        <div class="cap">WEF FoJ 2027 · กลยุทธ์เปลี่ยน AI เป็นผลิตภาพ (ร้อยละของนายจ้าง) · Figure 5.13 หน้า 98–99</div>
+      </div>
+      <div class="adapt">
+        <h4 class="">แนวทางปรับ (ภาษาง่าย)</h4>
+        <ul>
+          <li class="">ก่อนขอซื้อหรือเปิดใช้เครื่องมือใหม่ ให้ "วาดขั้นตอนงานใหม่" ให้เสร็จก่อน ว่าส่วนไหนให้ AI ส่วนไหนต้องใช้วิจารณญาณของคน</li>
+          <li class="">เลือกงาน 1 งานที่ใส่ AI ไปแล้วแต่ขั้นตอนยังเหมือนเดิม แล้วออกแบบใหม่ นี่คือโปรเจกต์นำร่องที่เล็กและเห็นผลเร็ว</li>
+          <li class="">ผูก KPI ผู้บริหารกับ "ผลของงานที่เปลี่ยน" ไม่ใช่แค่จำนวนคนที่ผ่านอบรม</li>
+        </ul>
+        <div class="flag">เทียบกับ 2025: "41% วางแผนลดคนเมื่อ AI ทดแทน" แล้ว 2027 เหลือ Downsizing 17% และ 59% รื้อโครงสร้างงาน · คนละคำถาม อย่าบอกว่า "ลดลงเท่านี้" ให้บอกว่า "ทิศทางเปลี่ยน"</div>
+      </div>
+    </div>
+
+    <div class="ex rv" data-g="">
+      <div>
+        <div class="tag">ภาพที่ 3 · ช่วง 4 นำ AI เข้าองค์กร</div>
+        <h3 class="">เห็นความเสี่ยงชัด แต่ไม่ลงมือ: จุดบอด Skill Erosion</h3>
+        <p class="hd">องค์กรป้องกันการใช้ AI ผิดและผลลัพธ์ที่ไม่แม่นยำอย่างจริงจัง แต่เรื่องที่ HR เป็นเจ้าของโดยตรง คือ "ทักษะคนเสื่อม" ช่องว่างกว้างที่สุด</p>
+        <div class="bars" style="margin-top:22px">
+          <div class="bar"><span class="l">ใช้ AI ผิดประเภท · ป้องกันเชิงรุก</span><span class="t"><i data-w="47" data-max="60"></i></span><span class="v">47%</span></div>
+          <div class="bar"><span class="l">ผลลัพธ์ AI ไม่น่าเชื่อถือ · ป้องกันเชิงรุก</span><span class="t"><i data-w="43" data-max="60"></i></span><span class="v">43%</span></div>
+          <div class="bar hl"><span class="l">ทักษะเสื่อม · ป้องกันเชิงรุก</span><span class="t"><i data-w="29" data-max="60"></i></span><span class="v">29%</span></div>
+          <div class="bar hl"><span class="l">ทักษะเสื่อม · แค่เฝ้าดู</span><span class="t"><i class="soft" data-w="53" data-max="60"></i></span><span class="v">53%</span></div>
+        </div>
+        <div class="cap">WEF FoJ 2027 · Figure 5.13 และ 5.14 หน้า 98–99 · ช่องว่างเฝ้าดูกับลงมือ 24 จุด</div>
+      </div>
+      <div class="adapt">
+        <h4 class="">แนวทางปรับ (ภาษาง่าย)</h4>
+        <ul>
+          <li class="">วัดสิ่งที่คน "ทำได้ใหม่จริง" แทนจำนวนชั่วโมงอบรม แล้วใช้ข้อมูลทักษะที่ตรวจสอบได้ตอนตัดสินใจเรื่องคนอย่างน้อย 1 เรื่อง</li>
+          <li class="">ออกแบบ "งานฝึก" ระดับเริ่มต้นใหม่ ให้ AI เป็นโค้ชที่ถามต่อ ไม่ใช่ตอบแทน เพื่อไม่ให้ท่อหัวหน้างานรุ่นถัดไปขาดตอน</li>
+          <li class="">ตั้งเจ้าของที่เป็นคนให้ทุก agent และตัวชี้วัดคุณภาพที่ทำให้หยุดโครงการได้</li>
+        </ul>
+        <div class="flag">ข้อเสนอของผู้บรรยายจากกรอบ 6 เสาหลัก (เสา 2–3) · เป็นการสังเคราะห์ ไม่ใช่ข้อค้นพบของ WEF</div>
+      </div>
+    </div>
+
+    <div class="ex rv" data-g="">
+      <div>
+        <div class="tag">ภาพเสริม · ช่วง 2 · เลนส์ SCGP: โรงงาน + อาเซียน</div>
+        <h3 class="">อาเซียนขาดฐานเทคและไซเบอร์หนักกว่าโลก</h3>
+        <p class="hd">นายจ้างใน SEA ระบุว่า Tech literacy (ไม่รวม AI) หายากที่สุดในโลก และ Cybersecurity หายากเป็นอันดับ 2 ขณะที่ยอดติดตั้งหุ่นยนต์โรงงานโต 20% แต่การจ้างงานโลกโตเพียง 1%</p>
+        <div class="bars" style="margin-top:22px">
+          <div class="bar hl"><span class="l">SEA · Tech literacy (ไม่รวม AI)</span><span class="t"><i data-w="24" data-max="30"></i></span><span class="v">24%</span></div>
+          <div class="bar"><span class="l">โลก · Tech literacy</span><span class="t"><i class="mute" data-w="16" data-max="30"></i></span><span class="v">16%</span></div>
+          <div class="bar hl"><span class="l">SEA · Cybersecurity</span><span class="t"><i data-w="28" data-max="30"></i></span><span class="v">28%</span></div>
+          <div class="bar"><span class="l">โลก · Cybersecurity</span><span class="t"><i class="mute" data-w="22" data-max="30"></i></span><span class="v">22%</span></div>
+          <div class="bar hl"><span class="l">SEA · Autonomous systems</span><span class="t"><i data-w="21" data-max="30"></i></span><span class="v">21%</span></div>
+          <div class="bar"><span class="l">โลก · Autonomous systems</span><span class="t"><i class="mute" data-w="13" data-max="30"></i></span><span class="v">13%</span></div>
+        </div>
+        <div class="cap">WEF FoJ 2027 · Figure 3.10–3.11 หน้า 50–51 · ร้อยละของนายจ้างที่ระบุว่าทักษะนั้นหายาก · ตัวเลขหุ่นยนต์ +20% และจ้างงานโลก +1%: Executive Synthesis หน้า 3</div>
+      </div>
+      <div class="adapt">
+        <h4 class="">แนวทางปรับ (ภาษาง่าย)</h4>
+        <ul>
+          <li class="">ถามหัวหน้าสายโรงงานว่า งานหน้างานชิ้นไหนใกล้ถูกระบบอัตโนมัติรับแทน และคนที่ทำงานนั้นมีเส้นทางย้ายไปงานใหม่หรือยัง</li>
+          <li class="">อุดฐาน Tech literacy และ Cybersecurity ก่อนขยาย agent ในงาน HR เพราะข้อมูลพนักงานเป็นข้อมูลอ่อนไหว</li>
+          <li class="">เวลาคุยกับผู้บริหารที่ดูแลหลายประเทศ ใช้เลนส์อาเซียนแทนค่าเฉลี่ยโลก จะตรงกับโจทย์ของ SCGP มากกว่า</li>
+        </ul>
+        <div class="flag">SEA เป็นตัวเลขระดับภูมิภาค ไม่ใช่เฉพาะไทย · ตัวเลขหุ่นยนต์และจ้างงานโลกมาจากบทสังเคราะห์ ไม่ระบุหน้าในรายงาน WEF</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="pg alt" id="explorer">
+  <div class="wrap">
+    <div class="sh rv" data-g="">
+      <div class="kick">คลังเทรนด์สำรอง</div>
+      <h2 class="">เลือกช่วง แล้วดู <em>ตัวเลขที่หยิบไปขึ้นสไลด์ได้</em></h2>
+      <p class="lead">กดชิปเพื่อกรองตามช่วงของเซสชัน กด "แนวทางปรับ" บนการ์ดเพื่อดูว่าตัวเลขนี้เอาไปทำอะไรต่อได้</p>
+    </div>
+    <div class="legend"><span><span class="gr">●</span> รายงานต้นทาง ระบุหน้า/ลิงก์ในไฟล์</span><span><span class="gr">◐</span> แหล่งรองหรือสรุปผู้บริหาร ยังไม่มีลิงก์ต้นทาง ควรเช็กที่มา</span><span><span class="gr">◇</span> กรอบที่ผู้ออกแบบสังเคราะห์</span></div>
+    <div class="chips" id="chips" data-render=""></div>
+    <div class="grid" id="cards" data-render=""></div>
+  </div>
+</section>
+
+
+<section class="pg" id="ros">
+  <div class="wrap">
+    <div class="sh rv" data-g="">
+      <div class="kick">120 นาที · 14:30–16:30</div>
+      <h2 class="">ฟังสลับลงมือ <em>ทุก 20–25 นาที</em></h2>
+      <p class="lead">คลิกแต่ละช่วงบนแถบเวลา เพื่อดูสิ่งที่พูด กิจกรรม เทรนด์ที่ใช้ แนวทางปรับ และ 3 คำถามที่ใช้ถามทีม HR เปลี่ยน "เลนส์ผู้ฟัง" เพื่อเปลี่ยนข้อความแนวทางปรับ</p>
+    </div>
+    <div class="tlbar" id="tlbar" data-render=""></div>
+    <div class="ticks mono"><span>14:30</span><span>15:00</span><span>15:30</span><span>16:00</span><span>16:30</span></div>
+    <div class="aud"><b>เลนส์ผู้ฟัง ›</b><span id="audChips" data-render="" style="display:flex;gap:8px;flex-wrap:wrap"></span></div>
+    <div id="details" data-render=""></div>
+
+    <div class="sim rv" data-g="">
+      <div class="ctl">
+        <h3 style="font-size:20px;margin-bottom:4px" class="">จำลองเวลา</h3>
+        <p style="font-size:14px;color:var(--ink-2)" class="">ถ้าเริ่มช้าหรือเวลาบีบ ช่วงไหนควรย่อ จบจะกี่โมง</p>
+        <label><span>เริ่มช้ากว่ากำหนด</span><b class="mono" id="lateV">0 นาที</b></label>
+        <input type="range" id="late" min="0" max="20" step="1" value="0" aria-label="เริ่มช้า (นาที)">
+        <div class="tg" id="cuts" data-render=""></div>
+        <button class="mini" id="autoFit" type="button">จัดให้จบตามเวลา</button>
+        <button class="mini" id="simReset" type="button">รีเซ็ต</button>
+        <p style="font-size:12.5px;color:var(--ink-2);margin-top:12px" class="">ลำดับการย่อเป็นข้อเสนอของผู้บรรยาย ไม่ได้อยู่ในข้อเสนอที่ส่ง SCGP · ช่วงพักไม่ถูกตัด</p>
+      </div>
+      <div>
+        <table class="stbl"><thead><tr><th class="">ช่วง</th><th class="">เริ่ม–จบ</th><th class="">นาที</th></tr></thead><tbody id="simRows" data-render=""></tbody></table>
+        <div class="verdict" id="verdict">จบ 16:30 ตรงเวลา 16:30</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="pg dark" id="call">
+  <div class="wrap">
+    <div class="sh rv" data-g="">
+      <div class="kick">โหมดคอลบรีฟ</div>
+      <h2 class="">เปิดโชว์ <em>3 ภาพ</em> แล้วไล่ 6 คำถามกับ client</h2>
+      <p class="lead">กด ← → หรือปุ่มด้านล่างเพื่อเปลี่ยนภาพ ติ๊กคำถามที่ได้คำตอบแล้ว (ระบบจำสถานะในเครื่องนี้) จับเวลาได้</p>
+    </div>
+    <div class="callgrid rv" data-g="">
+      <div class="stage" id="stage" tabindex="0" aria-live="polite">
+        <div class="pn" id="stPn">ภาพที่ 1 · ช่วง 1 · 1 / 3</div>
+        <h3 id="stH" class="">ไทยเปลี่ยนเร็วกว่าโลก</h3>
+        <div class="bn" id="stBn">12% → 27%</div>
+        <p id="stP" class="">อัตราเปลี่ยนผ่านโครงสร้างตลาดงานของไทย เทียบค่าเฉลี่ยโลก 23% จากต่ำกว่าโลกเกือบครึ่ง เป็นสูงกว่าโลก</p>
+        <p class="mono" id="stS" style="font-size:12px;color:var(--on-night-mute)">WEF FoJ 2025 หน้า 204–205 · FoJ 2027 หน้า 215–216</p>
+        <div class="nav"><button class="btn" id="stPrev" type="button">← ก่อนหน้า</button><button class="btn" id="stNext" type="button">ถัดไป →</button></div>
+      </div>
+      <div>
+        <div class="panel" style="margin-bottom:18px">
+          <h4 class="">ตัวจับเวลา</h4>
+          <div class="timer" id="tmr">30:00</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="tmGo" type="button">เริ่ม / หยุด</button><button class="btn" id="tmRe" type="button">รีเซ็ต 30:00</button></div>
+        </div>
+        <div class="panel">
+          <h4 class="">6 คำถามสำหรับคุย Brief</h4>
+          <ul class="qs" id="qs" data-render=""></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="pg alt" id="pillars">
+  <div class="wrap">
+    <div class="sh rv" data-g="">
+      <div class="kick">ช่วง 5 · HR แบบใหม่</div>
+      <h2 class="">6 เสาหลัก <em>ครอบคลุม 22 โหนด</em></h2>
+      <p class="lead">จาก Strategic Synthesis (ไฟล์ 1) แต่ละเสามีเจ้าภาพ กรอบเวลา และตัวชี้วัด ทั้งหมดเป็นกรอบที่ผู้ออกแบบสังเคราะห์ ไม่ใช่ข้อมูลที่ SCGP ยืนยันแล้ว</p>
+    </div>
+    <div class="pgrid" id="pils" data-render=""></div>
+    <h3 style="margin:48px 0 4px;font-size:24px" class="">4 แผ่น Checklist ที่ใช้เปิดประชุมได้</h3>
+    <div class="tpl" id="tpls" data-render=""></div>
+    <h3 style="margin:48px 0 4px;font-size:24px" class="">แผน 4 ระยะ ธ.ค. 2569 – ไตรมาส 4 ปี 2570</h3>
+    <div class="phases" id="phs" data-render=""></div>
+  </div>
+</section>
+
+
+
+</main>
+
+<footer id="src">
+  <div class="wrap">
+    <h4 class="">แหล่งข้อมูลในหน้านี้</h4>
+    <p class="">World Economic Forum, The Future of Jobs Report 2025 (ม.ค. 2568) · <a href="https://www.weforum.org/reports/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">weforum.org/reports/the-future-of-jobs-report-2025</a><br>
+    World Economic Forum, The Future of Jobs Report 2027 (ธ.ค. 2569) · <a href="https://www.weforum.org/reports/the-future-of-jobs-report-2027/" target="_blank" rel="noopener">weforum.org/reports/the-future-of-jobs-report-2027</a><br>
+    ตัวเลข WEF ทั้งหมดมาจากไฟล์ "WEF Future of Jobs 2025 vs. 2027" ที่ผู้ใช้แนบ ซึ่งระบุหน้าอ้างอิงไว้</p>
+    <p class="">Re-architecting HR 2027 · Key Trend Exhibits (14 สไลด์) · Re-Architecting HR for 2027: Strategic Synthesis (6 Pillars, Templates, 17 รายการ SCGP) · ข้อเสนอเนื้อหาเซสชันที่ส่ง SCGP (ลำดับและเวลา 120 นาที)</p>
+    <p class="">"แนวทางปรับ" และการจับคู่เทรนด์กับช่วง เป็นข้อเสนอของผู้บรรยาย · ข้อมูลภายในของ SCGP ที่ปรากฏในหน้านี้เป็นข้อมูลประกอบการวางแผน และต้องยืนยันกับทีม SCGP ก่อนนำไปใช้จริง</p>
+  </div>
+</footer>
+
+<script id="edits-json" type="application/json">{}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+'use strict';
+var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+var $ = function(s,r){return (r||document).querySelector(s)};
+var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function h(tag,attrs){var e=document.createElement(tag);attrs=attrs||{};
+  for(var k in attrs){ if(k==='class')e.className=attrs[k]; else if(k==='text')e.textContent=attrs[k]; else if(k==='html')e.innerHTML=attrs[k]; else e.setAttribute(k,attrs[k]); }
+  for(var i=2;i<arguments.length;i++){var c=arguments[i]; if(c==null)continue; e.appendChild(typeof c==='string'?document.createTextNode(c):c);} return e;}
+function ls(k,v){try{ if(v===undefined)return localStorage.getItem(k); localStorage.setItem(k,v);}catch(e){return null}}
+var ROOT=document.documentElement;
+var VIEW=ROOT.getAttribute('data-mode')==='view';           /* ไฟล์ส่งออกสำหรับทีม: ไม่มีโหมดแก้ไข */
+var SHOWINT=!VIEW||ROOT.getAttribute('data-int')==='1';     /* โน้ตผู้บรรยาย + ธงตรวจที่มา */
+function safe(f){try{f()}catch(e){}}
+function on(sel,ev,fn){var n=document.querySelector(sel); if(n) n.addEventListener(ev,fn)}
+
+/* ===================== DATA ===================== */
+var STOPS=[
+ {n:1,t:'โลกเปลี่ยน',kn:'+89 ล้าน',d:'งานสุทธิเพิ่ม แต่เนื้องานข้างในเปลี่ยนเร็ว'},
+ {n:2,t:'ทักษะเปลี่ยน',kn:'40%',d:'ของทักษะหลักจะเปลี่ยนใน 5 ปี ปริญญาเหลือ 23%'},
+ {n:3,t:'ออกแบบงานใหม่',kn:'26%',d:'ที่มองว่าการรื้อโครงสร้างงานคือหัวใจ'},
+ {n:4,t:'AI ในองค์กร',kn:'53% vs 29%',d:'เฝ้าดู vs ลงมือป้องกันทักษะเสื่อม'},
+ {n:5,t:'HR แบบใหม่',kn:'#1 vs #1',d:'นายจ้างเลือกเส้นทางเติบโต พนักงานเลือกค่าจ้าง'}
+];
+/* cards: s=stop(0=เปิด,1-5), g=grade, f=flag(true=ไม่มีลิงก์ต้นทาง), a=แนวทางปรับ */
+var CARDS=[
+ {s:0,n:'~95%',x:'ขององค์กรยังไม่เห็นผลต่อกำไร-ขาดทุน (P&L) จาก GenAI คอขวดไม่ใช่โมเดล แต่คือองค์กรยังไม่ได้ออกแบบงานใหม่',src:'Key Trend Exhibits สไลด์ 2 · MIT NANDA (2025)',g:'◐',f:1,a:'ก่อนขอซื้อเครื่องมือเพิ่ม ถามก่อนว่า "มีงานไหนที่ขั้นตอนถูกออกแบบใหม่แล้วบ้าง" ถ้ายังไม่มี ให้เริ่มที่นั่น'},
+ {s:0,n:'79%',x:'ของตำแหน่งงานจะมี AI เข้าไปใช้ภายในปี 2032 โดย 38% เป็นแบบกึ่งอัตโนมัติถึงอัตโนมัติเต็มรูปแบบ',src:'WEF FoJ 2027 · บทที่ 1',g:'●',a:'เลิกถามว่า "ใครใช้ AI แล้วบ้าง" เปลี่ยนเป็น "งานไหนของเราเปลี่ยนวิธีทำแล้ว" เพราะการใช้ AI กำลังจะเป็นเรื่องปกติ'},
+ {s:1,n:'+89 ล้าน',x:'ตำแหน่งงานสุทธิภายในปี 2032 (สร้างใหม่ 217 ล้าน ทดแทน 128 ล้าน) churn 23% เพิ่มจาก 22% (+78 ล้าน) ในรายงาน 2025',src:'WEF FoJ 2027 · หน้า 6–7 · FoJ 2025 · หน้า 5–6',g:'●',a:'ใช้ประโยคนี้กับผู้บริหาร: "งานไม่ได้หาย แต่เนื้องานข้างในถูกเขียนใหม่" แล้วถามต่อว่าเรามีใครดูแลการเขียนใหม่นี้'},
+ {s:1,n:'12% → 27%',x:'อัตราเปลี่ยนผ่านโครงสร้างงานของไทย 2025 → 2027 เทียบค่าเฉลี่ยโลก 23% ไทยจากต่ำกว่าโลกเกือบครึ่ง กลายเป็นสูงกว่า',src:'WEF FoJ 2025 หน้า 204–205 · FoJ 2027 หน้า 215–216',g:'●',a:'อย่าปลอบทีมว่า "ไทยยังไม่เป็นไร" ให้เตรียมแผนกำลังคนหลายฉากทัศน์ที่ทบทวนทุกไตรมาส'},
+ {s:1,n:'63%',x:'ของนายจ้างทั่วโลกกำลังเจอแรงปะทะอย่างน้อย 3 ใน 5 กลุ่มเทรนด์ใหญ่พร้อมกัน (90% เจออย่างน้อย 2 กลุ่ม)',src:'WEF FoJ 2027 · บทที่ 1',g:'●',a:'อย่าเลือกประเด็นเดียวแล้วแก้ ให้ดูว่างานของเราโดนกี่เรื่องพร้อมกัน (AI, คนสูงวัย, ต้นทุนเงิน, ภูมิรัฐศาสตร์)'},
+ {s:1,n:'19%',x:'คนอายุ 22–25 ในงานที่ได้รับผลกระทบจาก AI สูง ถูกจ้างต่ำกว่าระดับที่คาดไว้ เกิดจากการจ้างผู้เข้าใหม่น้อยลง ไม่ใช่เลิกจ้างกว้าง ผู้เขียนระบุว่าเป็น "รูปแบบที่สังเกตได้" ไม่ใช่การพิสูจน์เหตุผล',src:'Key Trend Exhibits สไลด์ 3 · Stanford Digital Economy Lab (อัปเดต ส.ค. 2569)',g:'◐',f:1,a:'ถามว่าประตูทางเข้าของเรา (เด็กจบใหม่ ช่างฝึกหัด) ยังเปิดอยู่ไหม แล้วออกแบบ "งานฝึก" ที่ให้ AI เป็นโค้ช'},
+ {s:1,n:'>20%',x:'ประชากรไทยอายุ 60+ เกิน 20% และประชากรลดลงต่อเนื่องปีที่ 5 งานต้องถูกออกแบบให้คนอายุ 50–60 ยังสร้างคุณค่าต่อได้',src:'Key Trend Exhibits สไลด์ 4 · IPSR มหิดล (สถิติ 2568)',g:'◐',f:1,a:'ทำแผนกำลังคน 50–70: ปรับกะ ความปลอดภัย และเส้นทางงานให้คนที่ยังอยากทำต่อ ใช้ตัวเลขอายุจริงของ SCGP (ต้องยืนยัน)'},
+ {s:1,n:'+20% vs +1%',x:'ยอดติดตั้งหุ่นยนต์โรงงานปี 2025 โต 20% จากปีก่อน (จีนครอง 59%) ขณะที่การจ้างงานโลกโตเพียง 1% ต่ำสุดนอกภาวะวิกฤตในรอบกว่า 30 ปี',src:'Executive Synthesis หน้า 3 (ชุดข้อมูลปลายปี 2026 ที่ผู้สังเคราะห์ใช้ประกอบ WEF 2027)',g:'◐',f:1,a:'สำหรับสายโรงงานและบรรจุภัณฑ์: ถามว่างานหน้างานชิ้นไหนใกล้ถูกระบบอัตโนมัติรับแทน และคนที่ทำงานนั้นมีเส้นทางย้ายไปงานใหม่หรือยัง'},
+ {s:1,n:'33% vs 13%',x:'ข้อจำกัดด้านการลงทุนและเทคโนโลยีจากต่างชาติของไทยอยู่ที่ 33% เทียบโลก 13% (สูงกว่า 2.5 เท่า) และข้อจำกัดด้านทุนมนุษย์ระดับสูง/สูงมากของไทย 81% เทียบโลก 71% แถวปี 2025 วัดคนละตัวชี้วัด เทียบเป็นแนวโน้มไม่ได้',src:'WEF FoJ 2027 · Thailand Economy Profile หน้า 215–216',g:'●',a:'เมื่อเทคโนโลยีและเงินลงทุนจากต่างชาติเข้าถึงยาก การเลื่อนตำแหน่งและพัฒนาคนภายในจึงเป็นคันโยกหลักของไทย (46%) ถามว่า HR มีข้อมูลทักษะพอจะเลื่อนคนจากหลักฐานจริงหรือยัง'},
+ {s:1,n:'−22% · −16%',x:'Web Developers (−22%) และ Software Testers (−16%) ติด 15 อาชีพที่หดตัวเร็วสุด พลิกจากรายงานปี 2025 ที่งานพัฒนาซอฟต์แวร์ยังอยู่กลุ่มโตเร็ว Moravec’s Paradox ใช้อธิบายว่างานหน้าจอและโค้ดจำลองได้ง่ายกว่างานกายภาพ (เกษตร ก่อสร้าง พยาบาล)',src:'Executive Synthesis หน้า 2 และ 4 (อ้าง WEF FoJ 2027) · Reconomics (วิดีโอผู้เชี่ยวชาญ)',g:'◐',a:'ใช้เป็นประโยคเชื่อมช่วง 1: งานหน้าจอโดนก่อน งานหน้างานและงานดูแลยังโต แล้วให้ทีมประเมินว่างานของตัวเองเป็นงานหน้าจอกี่ส่วน'},
+ {s:2,n:'40%',x:'ทักษะหลักที่จะเปลี่ยนใน 5 ปี ทรงตัวสูง (2025 คาดไว้ 39%) ความหมายคือเนื้อหาข้างในงานถูกเขียนใหม่ ไม่ได้แปลว่า 40% ของงานหาย',src:'WEF FoJ 2027 · หน้า 6–7 · FoJ 2025 · หน้า 5–6',g:'●',a:'ทบทวนว่าหลักสูตรและเกณฑ์ประเมินของเรายังอิงทักษะแบบเดิมกี่ %'},
+ {s:2,n:'23%',x:'ของนายจ้างมองว่าวุฒิปริญญาเป็นเครื่องมือประเมินทักษะที่สำคัญ (ราวครึ่งหนึ่งของระดับปี 2023) และ 88% บอกว่าท่อสรรหาแบบเดิมไม่พอสำหรับ 5 ปีข้างหน้า',src:'WEF FoJ 2027 · ภาพรวมจุดพลิกผัน',g:'●',a:'ลองเปลี่ยน 1 ตำแหน่งให้ถาม "ทำอะไรได้ พิสูจน์อย่างไร" แทน "จบอะไร กี่ปี"'},
+ {s:2,n:'7 ใน 10',x:'ทักษะหลักยังเป็นทักษะมนุษย์ (ยืดหยุ่น คิดวิเคราะห์ สร้างสรรค์ ร่วมมือ ใฝ่รู้ ภาวะผู้นำ) แม้ AI literacy ขึ้นอันดับ 1 และ AI/automation/data application อันดับ 2',src:'WEF FoJ 2027 · ภาพรวมทักษะ',g:'●',a:'เมื่ออบรม AI ให้จับคู่กับทักษะมนุษย์เสมอ (คิดวิเคราะห์ ตัดสินใจ) อย่าสอนเครื่องมืออย่างเดียว'},
+ {s:2,n:'44%',x:'ของตำแหน่งที่มีทักษะใกล้เคียงกับงานที่กำลังหดตัวก็หดตัวด้วย และราว 6 ใน 10 เส้นทางย้ายงานต้องข้ามสายงาน งานที่โตเกินครึ่งต้องการทักษะผสม 3 กลุ่มขึ้นไป (งานหดตัวมี 14%)',src:'WEF FoJ 2027 · บทที่ 4 (หน้า 64–75)',g:'●',a:'อย่าส่งคนไป Reskill ในสายเดิม ให้ทำ "แผนที่ทักษะข้ามสายงาน" แล้วดูว่าเส้นทางไหนเปิดอยู่จริง'},
+ {s:2,n:'64 คน',x:'ต่อ 100 คน ต้องได้รับการฝึกอบรม (2025: 59) และ 14 คนมีแนวโน้มไม่ได้รับการฝึก (2025: 11) ช่องว่างกว้างขึ้นทั้งสองด้าน',src:'WEF FoJ 2025 หน้า 52 · FoJ 2027 หน้า 83',g:'●',a:'ตั้งเป้าให้ถึง "คนที่ไม่ได้ถูกนับในแผนอบรม" (พนักงานกะ แรงงานหน้างาน) ก่อนเพิ่มหลักสูตรให้คนที่เรียนอยู่แล้ว'},
+ {s:2,n:'<1 ใน 700',x:'การจ้างที่เปลี่ยนจริงจากการตัดเงื่อนไขปริญญา ช่องว่างระหว่าง "ประกาศว่าจ้างตามทักษะ" กับ "ผลจริง" ใหญ่มาก',src:'Key Trend Exhibits สไลด์ 6 · HBS/Burning Glass Institute (ข้อมูล 2023)',g:'◐',f:1,a:'ถ้าไม่มีข้อมูลทักษะที่ตรวจสอบได้ และถูกใช้ตัดสินใจจริง "จ้างตามทักษะ" ก็ยังเป็นแค่รายงาน'},
+ {s:2,n:'53% · +82%',x:'Figure 3.13 (ทักษะหลักปี 2032) แบ่งเป็น 3 แกน: AI Fluency นำโดย AI literacy (Core วันนี้ 53% โตเร็วสุด +82%) และ AI, automation and data application (52% / +80%) · ทักษะมนุษย์ (Agility, Creative thinking, Analytical & systems thinking, Curiosity) · Watch Next (Cybersecurity and networks, Technological literacy ไม่รวม AI)',src:'WEF FoJ 2027 · Figure 3.13 หน้า 49–55 · คำอธิบายประกอบโดย Clare Kitching',g:'●',a:'ให้ทีมจัดงานประจำวันของตัวเองลงใน 3 แกนนี้ แล้วดูว่าเวลาส่วนใหญ่อยู่ฝั่งไหน'},
+ {s:2,n:'27% · อันดับ 3',x:'Cybersecurity and networks เป็นทักษะ Core วันนี้เพียง 27% แต่โตเร็วอันดับ 3 สู่ปี 2032 (Watch Next) ขณะที่ Programming อยู่โซน Out of Focus: ไม่ใช่ Core วันนี้ (อ่านจากกราฟราว 10% ต้น ๆ) และโตต่ำมาก สะท้อนการเปลี่ยนจาก "คนเขียนโค้ดเอง" เป็น "คนกำกับระบบ AI"',src:'WEF FoJ 2027 · Figure 3.13 · ค่า Programming อ่านจากกราฟโดยผู้สังเคราะห์ (Executive Synthesis หน้า 5–6)',g:'◐',a:'ค่าที่อ่านจากกราฟให้พูดว่า "ราว ๆ" ไม่ใช่ตัวเลขตายตัว'},
+ {s:2,n:'33% · 33% · 23%',x:'ยิ่งโตยิ่งจ้างยาก: AI, automation & data application (33%) และ AI literacy (33%) จ้างยากสุด ทิ้งห่างอันดับรองเกือบ 10 จุด ตามด้วย Creative thinking 23%, Cybersecurity 22%, Leadership 21%, Analytical & systems thinking 21% วิกฤตขาดคนลามถึงทักษะความคิดและภาวะผู้นำ',src:'WEF FoJ 2027 · Figure 3.13 (ขนาดวงกลม = ความยากในการจ้าง) หน้า 49–55',g:'●',a:'ถ้าจ้างทักษะเหล่านี้ยาก ให้ถามว่าฝึกคนในทีมให้เข้าชุดทักษะได้เร็วกว่าไหม และมีเส้นทางข้ามสายงานรองรับหรือยัง'},
+ {s:2,n:'24% · 28%',x:'นายจ้างในเอเชียตะวันออกเฉียงใต้ (SEA) ระบุว่า Tech literacy (ไม่รวม AI) หายากที่สุดในโลกที่ 24% (โลก 16%) Cybersecurity หายาก 28% (อันดับ 2 ของโลก เทียบโลก 22%) และ Autonomous systems หายาก 21% (โลก 13%) เป็นตัวเลขระดับภูมิภาค ไม่ใช่เฉพาะไทย',src:'WEF FoJ 2027 · Figure 3.10–3.11 หน้า 50–51',g:'●',a:'สำหรับ SCGP ที่ขยายในอาเซียน: อุดฐานเทคและไซเบอร์ก่อนขยาย agent ในงาน HR เพราะข้อมูลพนักงานเป็นข้อมูลอ่อนไหว'},
+ {s:2,n:'$66 vs $46',x:'ข้อมูล Workhuman จาก 1.3 ล้านข้อความชื่นชมเพื่อนร่วมงาน: ความใส่ใจ/ช่วยเหลือถูกชมบ่อยสุด แต่รางวัลตัวเงินค่ากลางสูงสุดคือ Leadership $66 (พรีเมียม +13–25%) Mentoring $64 และ Analytical thinking $61 สูงกว่า Assisting & caring $49 และ Empathy $46',src:'WEF FoJ 2027 · Box 3.4 หน้า 54–55 (ข้อมูล Workhuman)',g:'●',a:'ชมบ่อยไม่เท่ากับจ่ายแพง: ตอนออกแบบเส้นทางทักษะ ให้ดูว่าองค์กรยอมจ่ายพรีเมียมให้ทักษะไหนจริง'},
+ {s:2,n:'Spence · 23%',x:'ตามทฤษฎี Signaling (Spence) การที่นายจ้างเชื่อวุฒิปริญญาเหลือ 23% คือจุดแตกหักของกลไก "ส่งสัญญาณคุณวุฒิ" บังคับให้องค์กรหันมาวัดทักษะจริง เช่น In-house skills assessment (52%) แทนใบปริญญา',src:'Executive Synthesis หน้า 4 · Reconomics (วิดีโอผู้เชี่ยวชาญ) · ตัวเลข 23% และ 52% จาก WEF FoJ 2027',g:'◐',a:'เริ่มที่ 1 ตำแหน่ง: ออกแบบวิธีให้ผู้สมัครและพนักงานพิสูจน์ทักษะจากงานจริง แทนการดูวุฒิอย่างเดียว'},
+ {s:2,n:'1 ใน 3',x:'แรงงานอายุน้อยกว่า 1 ใน 3 ทั่วโลกอยู่ในตำแหน่งที่ AI เปลี่ยนภาระงานระดับกลางถึงสูง Terry Bay เรียกภาวะที่บัณฑิตจบใหม่ทำงานต่ำกว่าระดับว่า The Squeeze at the First Rung',src:'WEF FoJ 2027 (ไฟล์ WEF 2025 vs. 2027 หัวข้อ 5, ไม่ระบุเลขหน้า) · Terry Bay (วิดีโอผู้เชี่ยวชาญ)',g:'◐',a:'ดูท่อ early-career ของ SCGP: งานระดับต้นที่ AI รับไปแล้ว มีงานฝึกแบบใหม่มาแทนหรือยัง'},
+ {s:3,n:'26%',x:'ของนายจ้างมองว่าการออกแบบโครงสร้างองค์กร เวิร์กโฟลว์ และความรับผิดชอบของงานใหม่เป็นหัวใจของกลยุทธ์ผลิตภาพ AI และมีเพียง 20% ที่ปรับ KPI ผู้บริหารให้สอดคล้อง',src:'WEF FoJ 2027 · Figure 5.13 หน้า 98–99',g:'●',a:'ทำ Task X-ray กับตำแหน่ง HR 2 ตำแหน่งที่ปริมาณงานสูง แล้วจึงเลือกเครื่องมือ'},
+ {s:3,n:'59% vs 17%',x:'นายจ้าง 59% เน้นรื้อโครงสร้างงานเพื่อย้ายคนไปภารกิจใหม่ ขณะที่ Downsizing เหลือ 17% (Attrition 22%) 2025 เคยมี 41% วางแผนลดคนเมื่อ AI ทดแทน',src:'WEF FoJ 2025 · FoJ 2027 (ตารางเปรียบเทียบ)',g:'●',a:'พูดว่า "ทิศทางเปลี่ยนจากลดคนเป็นรื้องาน" ห้ามพูดเป็นตัวเลขลดลงตรง ๆ เพราะวัดคนละคำถาม'},
+ {s:3,n:'94%',x:'IBM AskHR ตอบจบในระบบ 94% ของ 11.5 ล้านคำถาม (2024) เรื่องอ่อนไหวส่งต่อคน ประหยัดแล้วย้ายคนไปงานวิศวกรรมและขาย เริ่มมาตั้งแต่ 2018',src:'Key Trend Exhibits สไลด์ 7 · IBM AskHR (ตัวเลข 2024)',g:'◐',f:1,a:'ถ้าจะทำ HR chatbot ให้ออกแบบ "เรื่องที่ต้องส่งต่อให้คน" ตั้งแต่วันแรก และกำหนดงานที่จะเลิกทำ 3 อย่าง'},
+ {s:3,n:'~700',x:'Klarna ใช้ AI แทนงานราว 700 คน แต่พ.ค. 2025 ซีอีโอยอมรับว่าการเน้นต้นทุนทำให้คุณภาพเสีย จึงกลับมาจ้างคนดูแลการสนทนาลูกค้า',src:'Key Trend Exhibits สไลด์ 7 · คำแถลง Klarna (พ.ค. 2025)',g:'◐',f:1,a:'ใส่ "ตัวชี้วัดคุณภาพที่ทำให้หยุดโครงการได้" ลงในทุกโครงการ AI ก่อนเริ่ม'},
+ {s:3,n:'งานย่อย ≠ ตำแหน่ง',x:'ตามกรอบ Task-Based Change (Autor) AI แทนที่ "งานย่อย" ไม่ใช่ทั้งตำแหน่ง งานที่เกิดใหม่กับงานที่ถูกแทนที่จึงสลับคนเข้าแทนกันตรง ๆ ไม่ได้ Terry Bay เสนอกรอบ Automate vs. Complement ให้ถามว่า AI กำลังแทนคนหรือเสริมคน',src:'Executive Synthesis หน้า 4–5 · Reconomics และ Terry Bay (วิดีโอผู้เชี่ยวชาญ)',g:'◐',a:'ใช้เป็นภาษาเดียวกับ Task X-ray: แยกงานย่อยเป็น AI ทำ / ทำร่วมกัน / คนเท่านั้น แล้วค่อยถามว่าตำแหน่งต้องเปลี่ยนหรือไม่'},
+ {s:3,n:'44% · 28%',x:'งานประเภทใหม่ที่นายจ้างคาดว่าจะเกิดจริงจาก AI ภายในปี 2032: การตีความและต่อยอดผลลัพธ์จาก AI (44%) การตรวจสอบ กำกับดูแล และรับรองความถูกต้องของ AI (28%) และการควบคุมทีมมนุษย์-AI (Orchestrating human-AI teams)',src:'WEF FoJ 2027 (ไฟล์ WEF 2025 vs. 2027 หัวข้อ 5, ไม่ระบุเลขหน้า)',g:'◐',a:'ใน Task X-ray ให้ทุกโต๊ะเพิ่มคำถามข้อสุดท้าย: งานไหนยังไม่มีใครรับ แต่ต้องมีคนทำเมื่อ AI เข้ามา'},
+ {s:4,n:'53% / 29%',x:'ความเสี่ยงทักษะพนักงานเสื่อมจากการพึ่ง AI: 53% แค่เฝ้าดู มีเพียง 29% ที่ป้องกันเชิงรุก (ช่องว่าง 24 จุด)',src:'WEF FoJ 2027 · Figure 5.14 หน้า 98–99',g:'●',a:'ออกแบบงานที่ให้คนตรวจผลของ AI และตัดสินใจเอง พร้อมพี่เลี้ยง แล้ววัดว่า "เรียนรู้จริง" หรือ "ทำเสร็จเฉย ๆ"'},
+ {s:4,n:'24%',x:'ของทีมผู้บริหารเห็นตรงกันว่าใครเป็นเจ้าของ AI agent ถ้า agent ตัดสินเรื่องคน (คัดเลือก ประเมิน จัดตาราง ติดตาม) ต้องมีคนอธิบายและเซ็นรับได้',src:'Key Trend Exhibits สไลด์ 9 · Gartner (2026)',g:'◐',f:1,a:'ตั้ง Human Owner ที่เซ็นรับได้ให้ทุก agent ที่แตะเรื่องคน ใช้การ์ดเจ้าของ agent (Template 2)'},
+ {s:4,n:'2 ธ.ค. 2570',x:'EU AI Act เริ่มบังคับกลุ่มความเสี่ยงสูง (สรรหา ประเมินผล ติดตามพนักงาน) · ร่างกฎหมาย AI ไทยรับฟังความเห็น ก.ค.–ส.ค. 2569 · เวียดนามมีกฎหมาย AI แล้ว',src:'Key Trend Exhibits สไลด์ 10 · EU AI Act + Digital Omnibus; ETDA ร่างไทย',g:'◐',f:1,a:'เช็กว่าเครื่องมือ AI ในงานสรรหา/ประเมินของเรา เข้าข่ายความเสี่ยงสูงหรือไม่ (นี่เป็นกรอบชวนคิด ไม่ใช่คำแนะนำทางกฎหมาย)'},
+ {s:4,n:'49% · 52%',x:'นายจ้างเร่งปรับการสรรหาและพัฒนา early-career (49%) และทำ in-house skills assessment ควบคู่ Apprenticeship (52%) เพราะแรงงานอายุน้อยกว่า 1 ใน 3 อยู่ในตำแหน่งที่ AI เปลี่ยนภาระงานระดับกลางถึงสูง',src:'WEF FoJ 2027 · บทที่ 5 (หน้า 79–100)',g:'●',a:'อย่าปล่อยให้ AI กินงานระดับต้นจนไม่มีที่ฝึกคน ใส่ "งานฝึกแบบ AI Coach" ทดแทนทุกครั้งที่ AI รับงานระดับต้นไป'},
+ {s:5,n:'#1 vs #1',x:'นายจ้างจัดเส้นทางเติบโตเป็นกลยุทธ์ดึง-รักษาคนอันดับ 1 แต่พนักงานจัดค่าจ้างที่สูงขึ้นเป็นอันดับ 1 และชั่วโมงทำงาน/OT เป็นอันดับ 2 เปิดรับ Diverse Talent นายจ้างอันดับ 5 พนักงานอันดับ 15 (ADP 39,049 คน 37 ประเทศ)',src:'WEF FoJ 2027 · บทที่ 5 (อ้างข้อมูล ADP)',g:'●',a:'ก่อนออกแบบสวัสดิการ ให้ถามพนักงานหน้างานตรง ๆ ว่า "อะไรทำให้อยู่ต่อ" อย่าเดาจากมุมของ HR'},
+ {s:5,n:'47%',x:'นายจ้างยก "เส้นทางเติบโต/เลื่อนตำแหน่ง" ขึ้นเป็นอันดับ 1 (2025 อันดับ 1 คือสุขภาพและความเป็นอยู่ 64%) Remote ในประเทศลดจาก 43% เป็น 30%',src:'WEF FoJ 2025 · FoJ 2027 (ตารางเปรียบเทียบ)',g:'●',a:'ทำให้เส้นทางเลื่อนตำแหน่งชัดและอิงหลักฐานทักษะ โดยเริ่มที่ 1 ตระกูลงาน'},
+ {s:5,n:'Chief People & Digital',x:'Moderna รวม HR กับ IT ใต้ Chief People and Digital Technology Officer เพราะเมื่องานแบ่งระหว่างคนกับระบบ ต้องมีหน่วยเดียวออกแบบรอยต่อ คำถามถึงห้อง: ใครในองค์กรเราเป็นเจ้าของ "การออกแบบงาน"',src:'Key Trend Exhibits สไลด์ 11 · Moderna (ปลายปี 2567)',g:'◐',f:1,a:'ตั้งเจ้าของ "การออกแบบงาน" ร่วม HR + IT + เจ้าของธุรกิจ 1 คน ก่อนจะคุยเรื่องเปลี่ยนชื่อตำแหน่ง'},
+ {s:5,n:'Human–Agent Ratio',x:'หน่วยวัดกำลังคนใหม่: ถ้า headcount คงที่แต่ agent เพิ่มเป็น 3 เท่า ตัวชี้วัดผลิตภาพแบบเดิมจะหลอกตา ต้องกำหนดว่างานแต่ละแบบควรมีกี่คนต่อกี่ agent',src:'Key Trend Exhibits สไลด์ 12 · Microsoft Work Trend Index 2025',g:'◐',f:1,a:'ทดลองรายงาน human–agent ratio กับกระบวนการเดียวก่อน แล้วค่อยขยาย'},
+ {s:5,n:'HR + Data Entry',x:'NDTV World (Arjun Mahendran) ชี้ว่าตลาดเกิดใหม่รับแรงสั่นสะเทือนสูงกว่าโลก (อินเดีย churn 28% เทียบโลก 23%) และพนักงาน HR ติดกลุ่มเสี่ยงหดตัวหนักร่วมกับ Data Entry และงานธุรการ เป็นบริบทของอินเดีย ไม่ใช่ตัวเลขของไทย',src:'Executive Synthesis หน้า 5 · NDTV World (วิดีโอผู้เชี่ยวชาญ)',g:'◐',a:'ใช้เป็นสัญญาณเตือนระดับ "งาน" ไม่ใช่ระดับอาชีพ: ถามห้องว่างาน HR ส่วนไหนเป็นงานเอกสารและประสานงานที่ควรรื้อก่อน (ข้อเสนอของผู้บรรยาย)'},
+ {s:5,n:'3 ชั้นทักษะ',x:'สูตร Skill Bundle 3 ชั้น เพราะงานที่โตเกินครึ่งต้องการทักษะผสมตั้งแต่ 3 กลุ่มขึ้นไป (งานที่หดตัวมีเพียง 14%): เครื่องยนต์ = AI Fluency · พวงมาลัย = Leadership, Mentoring, Creative และ Analytical thinking · เกราะป้องกัน = Tech literacy ไม่รวม AI และ Cybersecurity ควบคู่ AI Governance',src:'WEF FoJ 2027 (ตัวเลข 3 กลุ่ม / 14%) · Executive Synthesis หน้า 6–7 (สูตร 3 ชั้นเป็นการสังเคราะห์)',g:'◇',a:'ออกแบบหลักสูตรหรือเส้นทางเติบโตเป็นชุด 3 ชั้นพร้อมกัน ไม่ใช่ส่งคนไปอบรมทักษะเดี่ยว'}
+];
+var STOPNAME=['เปิด','ช่วง 1 โลกเปลี่ยน','ช่วง 2 ทักษะเปลี่ยน','ช่วง 3 ออกแบบงานใหม่','ช่วง 4 AI ในองค์กร','ช่วง 5 HR แบบใหม่'];
+
+/* run of show (เวลาเดิมตามข้อเสนอที่ส่ง SCGP) */
+var SEG=[
+ {id:'open',k:'k',lab:'เปิด',st:'14:30',m:10,t:'เปิด: ทำไม AI ดี แต่องค์กรยังไม่ได้ผล',say:'เชื่อมกับแผนปี 2027 จากช่วงเช้า และตั้งโจทย์ของบ่ายนี้',act:'โหวตสด: วันนี้ทีมใช้ AI ในงานแค่ไหน',stop:0,
+   trend:['MIT NANDA ~95% ยังไม่เห็นผลต่อ P&L (ควรเช็กที่มา)','AI จะเข้าไปใช้ใน 79% ของตำแหน่งงานภายในปี 2032 (WEF 2027)'],
+   ad:{all:'เริ่มจากถามห้องว่า "ใช้ AI กับงานอะไรแล้ว และขั้นตอนงานนั้นเปลี่ยนหรือยัง" ถ้ายังไม่เปลี่ยน คือสัญญาณแรกของปัญหา',hrbp:'คิดถึงฝ่ายธุรกิจที่คุณดูแล: เขาใช้ AI แล้วหรือยัง และงานเปลี่ยนจริงไหม',coe:'คิดถึงโปรแกรมที่คุณรับผิดชอบ (สรรหา พัฒนา ค่าตอบแทน): มีขั้นตอนไหนแค่ใส่ AI ลงบนของเดิม',svc:'คิดถึงงานบริการ HR ที่ทำซ้ำทุกวัน: มีงานไหนที่ AI ช่วยแล้วแต่ขั้นตอนยังเหมือนเดิม'}},
+ {id:'s1',k:'s',lab:'1',st:'14:40',m:20,t:'1 · โลกที่เปลี่ยนเร็วกว่าแบบแผน',say:'แรงกดดันหลายด้าน อายุของทักษะ งานตามโปรเจกต์',act:'"จริงหรือมั่ว?" ทายข่าวและตัวเลขเรื่องงาน',stop:1,
+   trend:['งานสุทธิ +89 ล้าน, churn 23%','ไทย churn 12% → 27% (โลก 23%)','63% ของนายจ้างเจอ 3 ใน 5 กลุ่มเทรนด์พร้อมกัน','Stanford 19% และตัวเลขประชากรไทย (ยังไม่มีลิงก์ต้นทาง)','หุ่นยนต์โรงงานติดตั้งโต 20% สวนทางจ้างงานโลกโต 1% · ไทยมีข้อจำกัดเทค/ลงทุนต่างชาติ 33% (โลก 13%)','Web Developers −22% และ Software Testers −16% ติด 15 อาชีพหดตัวเร็วสุด (Moravec’s Paradox: งานหน้าจอโดนก่อนงานหน้างาน)'],
+   ad:{all:'เลิกถาม "ตำแหน่งไหนจะหาย" แล้วถามว่า "งานย่อยไหนในตำแหน่งเรากำลังเปลี่ยนเนื้อ"',hrbp:'คุยกับหัวหน้าโรงงานหรือฝ่ายธุรกิจเรื่อง "งานในสายเขาเปลี่ยนตรงไหน" อย่างน้อยปีละ 2 รอบ',coe:'ทบทวนว่าหลักสูตรและเกณฑ์สรรหายังอิงทักษะแบบเดิมอยู่กี่ส่วน',svc:'จดคำถามที่พนักงานถามซ้ำที่สุด 10 ข้อ เพราะนั่นคือเมนูแรกที่ AI ควรช่วย'}},
+ {id:'s2',k:'s',lab:'2',st:'15:00',m:20,t:'2 · สกิลเทรนด์: จากตำแหน่งสู่ทักษะ',say:'การจ้างและพัฒนาตามทักษะ ทักษะที่ AI ทดแทนยาก ตัวชี้วัดใหม่',act:'โหวตสด: สัดส่วนเวลางานของทีมวันนี้',stop:2,
+   trend:['ทักษะหลักเปลี่ยน 40% ใน 5 ปี','ปริญญาเหลือ 23% เป็นเครื่องมือประเมินทักษะ','7 ใน 10 ทักษะหลักเป็นทักษะมนุษย์','44% ของงานที่ทักษะใกล้กับงานที่หดตัวก็หดตัวด้วย','Figure 3.13: AI Fluency (53% / +82%) · ทักษะมนุษย์ · Watch Next: Cybersecurity (27% โตอันดับ 3) · Programming อยู่โซน Out of Focus','SEA ขาด Tech literacy สูงสุดในโลก 24% และ Cybersecurity 28% (อันดับ 2) · จ้างยากสุด: AI 33% Creative 23% Cyber 22%','Workhuman (Box 3.4): Leadership $66 (+13–25%) vs Empathy $46 ชมบ่อยไม่เท่ากับจ่ายแพง'],
+   ad:{all:'เปลี่ยนคำถามสรรหา/เลื่อนตำแหน่งจาก "จบอะไร กี่ปี" เป็น "ทำอะไรได้ พิสูจน์อย่างไร" เริ่มที่ 1 ตำแหน่ง',hrbp:'ให้หัวหน้างานเขียน 5 ทักษะที่แยกคนเก่งของทีมออกมา (ตัวเลข 5–7 ทักษะมาจากสไลด์ ควรเช็กที่มา)',coe:'ทำแผนที่ทักษะข้ามสายงาน เพราะราว 6 ใน 10 เส้นทางย้ายงานต้องข้ามตระกูลงาน',svc:'ปรับแบบฟอร์มและข้อมูลให้เก็บ "ทักษะที่ทำได้จริง" ไม่ใช่แค่ตำแหน่งและวุฒิ'}},
+ {id:'s3',k:'s3',lab:'3',st:'15:20',m:25,t:'3 · ออกแบบงานใหม่ ไม่ใช่แปะ AI',say:'แยกงาน 3 แบบ และงานช่วงกลางระหว่างคนกับ AI',act:'Task X-ray: แต่ละโต๊ะแยกงานของตำแหน่ง HR หนึ่งตำแหน่ง',stop:3,
+   trend:['26% มองการรื้อโครงสร้างงานเป็นหัวใจ (44% เน้นอบรมเครื่องมือ)','59% รื้อโครงสร้างงาน เทียบ Downsizing 17%','Klarna vs IBM AskHR (ยังไม่มีลิงก์ต้นทาง)','งานย่อยไม่ใช่ตำแหน่ง (Autor) · Automate vs. Complement (Terry Bay)','งานประเภทใหม่ 3 แบบ: ตีความผลลัพธ์ AI 44% · ตรวจสอบกำกับ 28% · คุมทีมมนุษย์-AI'],
+   ad:{all:'ทำ Task X-ray: เขียนงาน 10–15 งานของหนึ่งตำแหน่ง แล้วแยกเป็น AI ทำ / ทำร่วมกัน / คนเท่านั้น ก่อนซื้อหรือเปิดใช้เครื่องมือ',hrbp:'เลือกตำแหน่งที่ฝ่ายธุรกิจบ่นว่า "งานเยอะ ซ้ำ" แล้วทำ X-ray ร่วมกับหัวหน้าเขา',coe:'เลือกงานที่ใส่ AI แล้วแต่ขั้นตอนเหมือนเดิม แล้วออกแบบขั้นตอนใหม่ก่อน',svc:'เริ่มที่งานเอกสารและตอบคำถามซ้ำ (เส้นทางของ IBM AskHR) และกำหนดว่าเรื่องไหนต้องส่งต่อให้คน'}},
+ {id:'brk',k:'k',lab:'พัก',st:'15:45',m:5,t:'พักยืดเส้น',say:'เปลี่ยนจังหวะก่อนครึ่งหลัง',act:'—',stop:-1,trend:[],ad:{all:'ใช้ช่วงพักเก็บใบงาน Task X-ray 2–3 โต๊ะ เพื่อนำมาแบ่งปันในช่วง 4',hrbp:'—',coe:'—',svc:'—'}},
+ {id:'s4',k:'s',lab:'4',st:'15:50',m:15,t:'4 · นำ AI เข้าองค์กร ให้คนกับ AI ตัดสินใจได้ดีขึ้น',say:'3 ขั้นการนำ AI เข้าไป การแบ่งงานตัดสินใจระหว่างคนกับ AI บทบาทหัวหน้างาน',act:'แบ่งปันกรณีจริงจาก 2–3 โต๊ะ',stop:4,
+   trend:['ทักษะเสื่อม: 53% เฝ้าดู vs 29% ป้องกันเชิงรุก','24% ของทีมผู้บริหารเห็นตรงกันว่าใครเป็นเจ้าของ agent (ยังไม่มีลิงก์ต้นทาง)','EU AI Act เริ่มบังคับกลุ่มเสี่ยงสูง 2 ธ.ค. 2570 (ยังไม่มีลิงก์ต้นทาง)','early-career 49% · in-house skills assessment 52%'],
+   ad:{all:'ตั้ง 3 อย่างก่อนเปิดใช้ AI: เจ้าของที่เป็นคน ตัวชี้วัดคุณภาพที่หยุดโครงการได้ และการตรวจว่าทักษะคนไม่เสื่อม',hrbp:'เมื่อ AI ช่วยตัดสินเรื่องคน ให้ระบุว่าใครเป็นคนเซ็นรับผิดชอบ',coe:'ถ้ามีเครื่องมือ AI ในงานสรรหาหรือประเมิน ขอเอกสารอธิบายเหตุผลจากผู้ขาย (Vendor Audit)',svc:'ใช้ Handoff Tag 3 บรรทัด: AI ร่างตรงไหน / คนตรวจตรงไหน / ข้อจำกัดคืออะไร'}},
+ {id:'s5',k:'s',lab:'5',st:'16:05',m:15,t:'5 · Paradigm ใหม่ของ HR',say:'19 บทบาทใน 4 โซน และ 6 ทักษะใหม่',act:'ปักหมุดบนแผนที่: ตำแหน่งวันนี้ เทียบกับเป้าปี 2027',stop:5,
+   trend:['นายจ้างเลือกเส้นทางเติบโต (#1) พนักงานเลือกค่าจ้าง (#1)','Moderna: Chief People and Digital Technology Officer (ยังไม่มีลิงก์ต้นทาง)','Human–Agent Ratio เป็นหน่วยวัดใหม่ (ยังไม่มีลิงก์ต้นทาง)','6 เสาหลัก ครอบคลุม 22 โหนด (กรอบผู้ออกแบบสังเคราะห์)','NDTV World: พนักงาน HR ติดกลุ่มเสี่ยงหดตัวร่วมกับ Data Entry และธุรการ (บริบทอินเดีย)','Skill Bundle 3 ชั้น: เครื่องยนต์ (AI Fluency) · พวงมาลัย (Leadership & Systems Thinking) · เกราะป้องกัน (Tech & Cyber)'],
+   ad:{all:'เปลี่ยนวิธีทำงานก่อนเปลี่ยนชื่อตำแหน่ง: เลือกโปรเจกต์นำร่อง 1–2 เรื่อง และเลือก 3 งาน HR ที่จะเลิกทำในปี 2027',hrbp:'ปักหมุดว่าตัวเองอยู่โซนไหนวันนี้ และอยากอยู่โซนไหนปี 2027 แล้วเลือก 1 โปรเจกต์ที่ขยับได้',coe:'เลือกเสาหลัก 1 เสาที่ตรงกับโปรแกรมของคุณที่สุด แล้วดูตัวชี้วัดของเสานั้น',svc:'ระบุ 3 งานที่จะเลิกทำและส่งให้ AI หรือระบบ เพื่อปล่อยเวลาไปงานที่ต้องใช้คน'}},
+ {id:'cls',k:'k',lab:'สรุป',st:'16:20',m:10,t:'สรุป · Checklist 2027 และถามตอบ',say:'สิ่งที่เริ่มได้ใน 90 วัน',act:'ถามตอบสด พร้อมโหวตคำถามที่อยากรู้ที่สุด',stop:-1,
+   trend:['6 สัญญาณ 90 วัน: Task X-ray 2 ตำแหน่ง · เจ้าของที่เป็นคนให้ทุก agent · ตัวชี้วัดที่หยุดโครงการได้ · 5 ทักษะที่ตรวจสอบได้ · ติดตามร่างกฎหมาย AI ไทยและ EU · ทดลอง Human–Agent Ratio 1 กระบวนการ'],
+   ad:{all:'ให้ทุกโต๊ะเลือก 1 ใน 6 สัญญาณ แล้วตั้งชื่อคนรับผิดชอบก่อนออกจากห้อง',hrbp:'เลือกสัญญาณที่เกี่ยวกับฝ่ายธุรกิจของคุณ',coe:'เลือกสัญญาณที่เกี่ยวกับโปรแกรมของคุณ',svc:'เลือกสัญญาณที่เกี่ยวกับงานบริการของคุณ'}}
+];
+var QHR={"open": [["โหวต", "วันนี้งาน HR ที่คุณทำอยู่ มี AI ช่วยแล้วประมาณกี่ % (ยังไม่ใช้ / ไม่เกิน 25% / 25–50% / มากกว่า 50%)"], ["ยกมือ", "งานที่ใช้ AI ไปแล้ว ขั้นตอนเปลี่ยนไปจากเดิมจริง หรือแค่ทำของเดิมเร็วขึ้น"], ["คุยโต๊ะ", "ถ้าผู้บริหารถามว่า \"ใช้ AI แล้วได้อะไร\" วันนี้ทีมมีตัวเลขหรือหลักฐานอะไรให้ดูบ้าง"]], "s1": [["โหวต", "แรงกดดันไหนกระทบงานที่คุณดูแลมากที่สุดตอนนี้: AI / สังคมสูงวัยและขาดคน / ต้นทุนและเศรษฐกิจ / กฎระเบียบใหม่"], ["คุยโต๊ะ · คลังคำถามไฟล์ 1 (A10)", "ตำแหน่งว่างไหนของเรา ที่ต่อให้เปิดรับก็ไม่มีวันเติมได้ด้วยการจ้าง"], ["ถามตรง", "2 ปีที่ผ่านมา งานย่อยอะไรในตำแหน่งคุณเปลี่ยนเนื้อไปมากที่สุด ทั้งที่ชื่อตำแหน่งยังเหมือนเดิม"]], "s2": [["โหวต", "ตอนสรรหาหรือเลื่อนตำแหน่ง ในทางปฏิบัติเราดูอะไรมากกว่ากัน: วุฒิและจำนวนปี / ทักษะที่พิสูจน์ได้ / ครึ่งต่อครึ่ง"], ["คุยโต๊ะ", "5 ทักษะที่แยกคนเก่งออกจากคนทั่วไปในทีมคุณคืออะไร และเรามีหลักฐานของทักษะนั้นเก็บไว้ที่ไหน"], ["ถามตรง · Exec Prompt เสา 2", "ชั่วโมงอบรมที่เพิ่มขึ้นปีนี้ เปลี่ยนผลงานอะไรได้บ้าง"]], "s3": [["คุยโต๊ะ · ใบงาน Task X-ray", "ในตำแหน่ง HR ที่โต๊ะคุณเลือก งาน 10 งานที่กินเวลามากที่สุดคืออะไร และกี่งานเป็นงานเอกสาร ค้นข้อมูล หรือตอบคำถามซ้ำ"], ["ถามตรง", "มีงานไหนที่ใส่ AI ไปแล้วแต่ขั้นตอนยังเหมือนเดิม ถ้ารื้อใหม่ ใครต้องมานั่งออกแบบด้วยกัน (HR / IT / เจ้าของงาน)"], ["ยกมือ · Exec Prompt เสา 1", "ปี 2027 ทีมเราจะ \"เลิกทำ\" อะไร 3 อย่าง"]], "s4": [["ยกมือ", "AI ที่แตะเรื่องคน (สรรหา ประเมิน ตอบพนักงาน) ตอนนี้มีคนที่ชื่อชัดเจนและเซ็นรับผิดชอบได้ ครบทุกตัวหรือยัง"], ["ถามตรง · Exec Prompt เสา 1", "โครงการ AI ของเรามีตัวชี้วัดคุณภาพที่ทำให้หยุดโครงการได้ไหม"], ["คุยโต๊ะ", "เมื่อคนใหม่ใช้ AI ทำแทนขั้นตอนที่เคยใช้ฝึกงาน เรารู้ได้อย่างไรว่าเขายังเรียนรู้จริง"]], "s5": [["ถามตรง · Exec Prompt เสา 1", "ใครในองค์กรเราเป็นเจ้าของ \"การออกแบบงาน\" วันนี้"], ["ปักหมุด", "ตำแหน่งวันนี้ของคุณอยู่โซนไหนบนแผนที่ 19 บทบาท และปี 2027 อยากขยับไปโซนไหน"], ["คุยโต๊ะ", "ล่าสุดเมื่อไหร่ที่เราถามพนักงานหน้างานตรง ๆ ว่า \"อะไรทำให้คุณอยู่ต่อ\" และคำตอบตรงกับที่ HR คิดไหม"]], "cls": [["คุยโต๊ะ", "จาก 6 สัญญาณ 90 วัน ทีมคุณจะเริ่มเรื่องไหนก่อน และใครเป็นเจ้าของ"], ["ถามตรง", "อะไรอาจทำให้เรื่องนั้นไม่เกิดขึ้น และต้องการอะไรจากผู้บริหาร IT หรือฝ่ายธุรกิจ"], ["โหวต · Slido", "คำถามที่ยังค้างใจที่สุดเรื่อง AI กับงาน HR ที่อยากให้ตอบก่อนกลับ"]]};
+var AUDS=[['all','ทุกคน'],['hrbp','HRBP'],['coe','ศูนย์ความเชี่ยวชาญ'],['svc','ฝ่ายบริการ HR']];
+
+var TOP3=[
+ {pn:'ภาพที่ 1 · ช่วง 1',h:'ไทยเปลี่ยนเร็วกว่าโลก',bn:'12% → 27%',p:'อัตราเปลี่ยนผ่านโครงสร้างตลาดงานของไทย เทียบค่าเฉลี่ยโลก 23% จากต่ำกว่าโลกเกือบครึ่ง เป็นสูงกว่าโลก',s:'WEF FoJ 2025 หน้า 204–205 · FoJ 2027 หน้า 215–216'},
+ {pn:'ภาพที่ 2 · ช่วง 3',h:'ซื้อเครื่องมือก่อน รื้องานทีหลัง',bn:'44% vs 26%',p:'อบรมใช้เครื่องมือ 44% · เชื่อมระบบ 42% · Automation งานเดิม 38% · แต่รื้อโครงสร้างงานคือหัวใจเพียง 26% และปรับ KPI ผู้บริหารเพียง 20%',s:'WEF FoJ 2027 · Figure 5.13 หน้า 98–99'},
+ {pn:'ภาพที่ 3 · ช่วง 4',h:'เห็นความเสี่ยงทักษะเสื่อม แต่ไม่ลงมือ',bn:'53% vs 29%',p:'นายจ้างครึ่งหนึ่งแค่เฝ้าดู ขณะที่ป้องกันเชิงรุกเรื่องใช้ AI ผิด 47% และผลลัพธ์ไม่แม่น 43%',s:'WEF FoJ 2027 · Figure 5.13–5.14 หน้า 98–99'}
+];
+var QS=['ประเด็นหลักจากการประชุมแผนปี 2027 ช่วงเช้า ที่อยากให้บ่ายนี้ต่อยอด','สัดส่วนผู้เข้าร่วมตามสายงาน เช่น HRBP, ศูนย์ความเชี่ยวชาญ, ฝ่ายบริการ HR','การใช้ AI ในงาน HR ของ SCGP ตอนนี้ ทั้งที่ได้ผลและยังติดขัด','เรื่องที่ควรระวังหรือไม่ควรพูดถึงในห้องนี้','สิ่งที่อยากให้ผู้เข้าร่วมทำต่อหลังจบงาน','ข้อจำกัดของห้องและเครือข่าย สำหรับกิจกรรมผ่านมือถือ'];
+
+var PILS=[
+ {n:'01',t:'Work Re-Architecture & Human–Agent Operating Model',s:'รื้อผังงานก่อนซื้อเครื่องมือ และตั้งสถาปัตยกรรมคน + Agent',tl:'Q1–Q2 2027 (เร่งด่วน)',ow:'CHRO + CIO / Joint Work-Design Lead',kp:'Cycle Time และ Quality Delta ของงานที่รื้อผัง · Human–Agent Ratio รายงาน · งาน HR เดิมที่เลิกทำจริง ≥ 3 งาน',nd:['E15','E16','E17','F17','H12']},
+ {n:'02',t:'Talent Pipeline, AI-Coached Apprenticeship & 50–70 Workforce',s:'ซ่อมท่อสร้างหัวหน้างาน พิสูจน์ด้วยผลงาน และออกแบบงานรับคนวัย 50–70',tl:'Q1–Q4 2027',ow:'Head of Talent, L&D + Plant Operations',kp:'% การเลื่อนตำแหน่ง/รับคนที่อิงหลักฐานทักษะ · คะแนนวิจารณญาณของ Junior ที่ฝึกด้วย AI Coach · Retention และ Productivity กลุ่ม 50+',nd:['D16','D17','A15','H13']},
+ {n:'03',t:'Tacit Knowledge, Anti-Workslop & Agent Governance',s:'เก็บความรู้ช่างอาวุโส หยุดคุณภาพเสื่อมเงียบ และตั้งเจ้าของให้ทุก Agent',tl:'Q1–Q3 2027 (Governance เร่งด่วน)',ow:'HR Governance + Legal/Compliance + IT Security + Senior Plant Leads',kp:'100% ของ Agent/People-AI มีเจ้าของที่เป็นคนและทะเบียนสิทธิ์ · ชั่วโมงที่เสียกับ Workslop ลดลง · % ความรู้ช่างอาวุโสวิกฤตที่จดบันทึกพร้อมกติกา IP',nd:['G15','G17','B16','G16']},
+ {n:'04',t:'Trust Architecture, Productivity-Sharing & Voice Telemetry',s:'สร้างความชอบธรรมด้วยการแบ่งผลผลิตภาพ และตรวจจับความเงียบก่อนสาย',tl:'ก่อนเริ่มโครงการ AI (เร่งด่วน)',ow:'CEO + CHRO + Line Managers',kp:'กติกาแบ่งผลิตภาพชัดเจนก่อนเริ่มโครงการ AI · อัตราข้อเสนอแนะจากหน้างานรายไตรมาส · ดัชนี Voice vs. Silence',nd:['F16','I13'],fl:'เสานี้อ้างตัวเลข 40% กลัวตกงาน / 57% Job Hugging / 29% แอบต้าน แต่ไม่มีแหล่งอ้างอิงในหน้า (ควรเช็กที่มาเพิ่ม)'},
+ {n:'05',t:'Biological Resilience, Heat-Adaptive Shifts & Worker Data Ethics',s:'ยกร่างกาย ความร้อน และความยินยอมข้อมูล เป็นเงื่อนไขตั้งต้นของการออกแบบงาน',tl:'Q1–Q3 2027 (ก่อนหน้าร้อนสูงสุด)',ow:'EHS + Total Rewards + DPO + Plant HR',kp:'Heat-related incident = 0 และลด LTIFR · 100% Consent Registry สำหรับกล้อง/เซนเซอร์ · ROI ระยะยาวของสวัสดิการโรคเรื้อรัง/GLP-1',nd:['J11','J12','J13']},
+ {n:'06',t:'Compliance-by-Design, Geopolitical Agility & Horizon Radar',s:'เตรียมคนรับกฎสินค้า–คาร์บอน วางกำลังคนสลับได้ และตั้งเรดาร์ 5 สัญญาณ',tl:'Q2 2027 เป็นต้นไป (ต่อเนื่อง)',ow:'Strategic Workforce Planning + Sustainability + Supply Chain',kp:'ความพร้อมเจ้าของงานข้อมูลวัสดุ/EPR รายประเทศ · % บทบาทที่สลับคน/Agent/ฐานผลิตได้ · ทบทวน 5-Signal Watchlist รายไตรมาส',nd:['B17','C17','I12','K11']}
+];
+var TPLS=[
+ {t:'Template 1 · Pre-Deployment AI Work-Design & Kill-Switch Gate',li:['รื้อผังก่อนซื้อ: วาดขั้นตอนงานใหม่เสร็จแล้วหรือยัง แยกส่วนที่ AI ตรวจคำตอบได้ กับส่วนที่ต้องใช้วิจารณญาณ/ความปลอดภัยของคน','เจ้าของร่วม: มีชื่อเจ้าของงานออกแบบร่วม HR + IT + Business Owner 1 คนหรือไม่','Kill-Switch คุณภาพ: กำหนดตัวชี้วัดที่สั่งหยุดหรือย้อนกลับโครงการได้ทันทีหรือยัง','ผลต่อท่อฝึก: งานระดับต้นที่ AI รับไป มี "งานฝึกแบบ AI Coach" ทดแทนหรือไม่']},
+ {t:'Template 2 · Anti-Workslop Handoff & Agent Ownership Card',li:['Human Owner: ระบุชื่อ-นามสกุลของเจ้าของที่เป็นคนที่เซ็นรับ และขอบเขตสิทธิ์การเข้าถึงข้อมูล','Handoff Tag 3 บรรทัด: AI ร่างตรงไหน · มนุษย์ตรวจแล้วตรงไหน · ข้อจำกัดหรือข้อมูลที่ยังรอยืนยัน','Vendor Audit (People-AI): มีเอกสารอธิบายตรรกะและสัญญาแบ่งความรับผิดจากผู้ขายครบหรือไม่','Shadow AI Amnesty: เปิดช่องให้ลงทะเบียน agent ที่พนักงานสร้างเองอย่างปลอดภัย แทนการห้ามเฉย ๆ']},
+ {t:'Template 3 · Productivity-Sharing Covenant & Voice Telemetry',li:['คำตอบก่อนประกาศ: ผลิตภาพส่วนเพิ่ม (เช่นลดเวลา 30%) จะคืนให้พนักงานในรูปใด เป็นลายลักษณ์อักษร','กรอบสื่อสาร 3 ช่อง: สิ่งที่รู้แน่ชัด · สิ่งที่ยังไม่รู้ · เงื่อนไขที่จะทบทวนแผนใน 90 วัน','Voice vs. Silence Pulse รายไตรมาส: ข้อเสนอจากหน้างาน คำถามที่กล้าถามเรื่อง AI อัตราการเข้าร่วมทดลอง','ห้าม AI-Washing: ถ้าปรับโครงสร้างเพราะตลาด/ต้นทุน ให้บอกเหตุผลธุรกิจตรง ๆ']},
+ {t:'Template 4 · 5-Signal HR Horizon Watchlist & Trigger Matrix',li:['Signal 1 — AI Scientist วัสดุ/บรรจุภัณฑ์ · เริ่มสร้างทักษะ R&D Human–AI เมื่อคู่แข่งหรือพันธมิตรจดสิทธิบัตรวัสดุจาก AI','Signal 2 — กฎ EPR ไทย และ Carbon ETS · เปิดตำแหน่งเจ้าของข้อมูลวัสดุเมื่อกฎผ่านวาระหรือกำหนดวันบังคับ','Signal 3 — ภูมิรัฐศาสตร์ชิป/ภาษี/ชายแดน · สลับแผนผลิตหรือ Agent เมื่อภาษีหรือใบอนุญาตเกินเกณฑ์','Signal 4 — เกณฑ์หยุดงานจากความร้อน · ปรับกะ/จุดพักอัตโนมัติเมื่ออุณหภูมิเกินเกณฑ์ต่อเนื่อง','Signal 5 — Post-Quantum OT/IT และ Precision Health · อัปเดตนโยบาย PDPA/DPO และสวัสดิการเมื่อมาตรฐานเข้าตลาด']}
+];
+var PHS=[
+ {p:'PHASE 0 · ธ.ค. 2569',t:'Class Validation & Alignment',li:['ยืนยันตัวเลขและบริบท 17 จุดของ SCGP ในห้องเรียน','ใช้ 6 เสาหลักปิดจบช่วง 5 ให้เห็น "HR แบบใหม่" ครบ 22 โหนด','เลือก 1–2 กระบวนการนำร่อง และ "3 งาน HR ที่จะเลิกทำในปี 2570"']},
+ {p:'PHASE 1 · Q1 2570',t:'Trust, Governance & Safety Floor',li:['ประกาศกติกาแบ่งผลิตภาพ (F16) และมาตรฐาน Handoff Tag (G17)','ตั้งเจ้าของร่วม HR+IT (E17) และทะเบียน Agent + People-AI (G15, B16)','วางเกณฑ์ความร้อน/กะ (J11) และ Consent Registry ตาม PDPA (J12) ก่อนเข้าหน้าร้อน']},
+ {p:'PHASE 2 · Q2–Q3 2570',t:'Rewire Pilots & Pipeline Repair',li:['รื้อผังงานนำร่อง 1 งาน (เช่น H12, E15) พร้อม Kill-Switch (E16)','เริ่ม AI-Coached Apprenticeship (D17) และระบบเก็บความรู้ช่างอาวุโส (G16)','เปิดตัวแผนกำลังคนวัย 50–70 (A15) และทักษะ OT/IT ช่าง (H13)']},
+ {p:'PHASE 3 · Q4 2570+',t:'Scale, Multi-Scenario & Radar',li:['ใช้ข้อมูลทักษะที่ตรวจสอบได้ในการเลื่อนตำแหน่ง/รับคนจริงอย่างน้อย 1 กระบวนการ (D16)','ทบทวนแผนกำลังคนหลายฉากทัศน์ + กำลังคนสลับได้ (I12, C17) และ EPR (B17)','ประเมิน Voice/Silence Pulse (I13), GLP-1 ROI (J13) และ 5-Signal Watchlist (K11) ทุกไตรมาส']}
+];
+var CAV=[];
+var V17=[];
+
+/* ===================== RENDER ===================== */
+function renderChain(){
+  var c=$('#chain'); c.innerHTML='';
+  STOPS.forEach(function(s){
+    var b=h('button',{type:'button','data-stop':s.n},
+      h('i',{text:String(s.n)}), h('b',{text:s.t}), h('span',{class:'kn',text:s.kn}), h('p',{text:s.d}));
+    b.addEventListener('click',function(){ setFilter(s.n); var e=$('#explorer'); if(e) e.scrollIntoView({behavior:RM?'auto':'smooth'}); });
+    c.appendChild(b);
+  });
+}
+var filter=-1;
+function renderChips(){
+  var c=$('#chips'); c.innerHTML='';
+  var items=[[-1,'ทั้งหมด']].concat(STOPNAME.map(function(n,i){return [i,n]}));
+  items.forEach(function(it){
+    var b=h('button',{class:'chip',type:'button','data-f':it[0],text:it[1]});
+    b.addEventListener('click',function(){setFilter(it[0])});
+    c.appendChild(b);
+  });
+}
+function renderCards(){
+  var g=$('#cards'); g.innerHTML='';
+  CARDS.forEach(function(d,i){
+    var src=h('div',{class:'src'},h('span',{class:'gr',text:d.g+' '}),document.createTextNode(d.src));
+    if(d.f&&SHOWINT) src.appendChild(h('div',{class:'flag int',style:'margin-top:6px',text:'ไม่พบลิงก์ต้นทางในเอกสาร - ควรเช็กที่มาเพิ่ม'}));
+    var det=h('details',{},h('summary',{text:'แนวทางปรับ'}),h('p',{text:d.a}));
+    g.appendChild(h('article',{class:'card','data-s':d.s},h('div',{class:'st',text:STOPNAME[d.s]}),h('div',{class:'n',text:d.n}),h('p',{class:'tx',text:d.x}),det,src));
+  });
+}
+function setFilter(f){
+  filter=f;
+  $$('#chips .chip').forEach(function(b){b.classList.toggle('on',+b.getAttribute('data-f')===f)});
+  $$('#cards .card').forEach(function(c){c.hidden=(f!==-1 && +c.getAttribute('data-s')!==f)});
+  $$('#chain button').forEach(function(b){b.classList.toggle('on',+b.getAttribute('data-stop')===f)});
+}
+var aud='all', selSeg=1;
+function renderRos(){
+  var bar=$('#tlbar'); bar.innerHTML='';
+  SEG.forEach(function(s,i){
+    var b=h('button',{type:'button',class:s.k,style:'flex:'+s.m+' 1 0','data-i':i,'aria-label':s.t+' '+s.m+' นาที'},document.createTextNode(s.lab+' · '+s.m+'′'));
+    b.addEventListener('click',function(){selectSeg(i)});
+    bar.appendChild(b);
+  });
+  var ac=$('#audChips'); ac.innerHTML='';
+  AUDS.forEach(function(a){var b=h('button',{class:'chip',type:'button','data-a':a[0],text:a[1]});b.addEventListener('click',function(){setAud(a[0])});ac.appendChild(b);});
+  var d=$('#details'); d.innerHTML='';
+  SEG.forEach(function(s,i){
+    var end=addMin(s.st,s.m);
+    var tr=h('ul'); if(s.trend.length){s.trend.forEach(function(t){tr.appendChild(h('li',{text:t}))})}else{tr.appendChild(h('li',{text:'—'}))}
+    var gd=h('div');
+    AUDS.forEach(function(a){
+      var box=h('div',{class:'av','data-a':a[0]},h('div',{class:'guide'},h('span',{class:'gl',text:'แนวทางปรับ · '+a[1]}),document.createTextNode(s.ad[a[0]]||s.ad.all)));
+      gd.appendChild(box);
+    });
+    var col1=h('div',{},h('div',{class:'tm',text:s.st+'–'+end},h('small',{text:s.m+' นาที'})),h('h3',{text:s.t}),h('p',{text:s.say}),s.act!=='—'?h('span',{class:'act',text:'กิจกรรม: '+s.act}):null);
+    var col2=h('div',{},h('h4',{text:'เทรนด์ที่ใช้ในช่วงนี้'}),tr);
+    var col3=h('div',{},h('h4',{text:'ผู้ฟังเอาไปทำอะไรต่อ'}),gd);
+    var det=h('div',{class:'detail','data-i':i},col1,col2,col3);
+    var ql=QHR[s.id];
+    if(ql){ var ol=h('ol'); ql.forEach(function(q){ol.appendChild(h('li',{'data-t':q[0],text:q[1]}))}); det.appendChild(h('div',{class:'qb'},h('h4',{text:'คำถามถามทีม HR (3 ข้อ)'}),ol)); }
+    if(s.tip&&SHOWINT) det.appendChild(h('div',{class:'tipb int'},h('h4',{text:'โน้ตผู้บรรยาย · คุมเวลา'}),h('p',{text:s.tip})));
+    d.appendChild(det);
+  });
+  selectSeg(selSeg); setAud(aud);
+}
+function selectSeg(i){selSeg=i;$$('#tlbar button').forEach(function(b){b.classList.toggle('on',+b.getAttribute('data-i')===i)});$$('#details .detail').forEach(function(x){x.classList.toggle('on',+x.getAttribute('data-i')===i)})}
+function setAud(a){aud=a;$$('#audChips .chip').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-a')===a)});$$('#details .av').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-a')===a)})}
+function toMin(t){var p=t.split(':');return +p[0]*60+ +p[1]}
+function fmt(m){m=Math.round(m);var hh=Math.floor(m/60),mm=m%60;return (hh<10?'0':'')+hh+':'+(mm<10?'0':'')+mm}
+function addMin(t,m){return fmt(toMin(t)+m)}
+
+/* simulator */
+var CUTABLE=['s1','s2','s4','s5']; var cutOn={};
+function renderCuts(){
+  var c=$('#cuts'); c.innerHTML='';
+  CUTABLE.forEach(function(id){
+    var s=SEG.filter(function(x){return x.id===id})[0];
+    var inp=h('input',{type:'checkbox','data-id':id});
+    inp.addEventListener('change',function(){cutOn[id]=inp.checked;simulate()});
+    c.appendChild(h('label',{},inp,document.createTextNode('ย่อช่วง '+s.lab+' ลง 5 นาที')));
+  });
+}
+function simulate(){
+  var late=+$('#late').value; $('#lateV').textContent=late+' นาที';
+  var t=toMin('14:30')+late, rows=$('#simRows'); rows.innerHTML='';
+  SEG.forEach(function(s){
+    var m=s.m-(cutOn[s.id]?5:0);
+    var tr=h('tr',{class:cutOn[s.id]?'cut':''},h('td',{text:s.t.replace(/^\d · /,'')}),h('td',{class:'m',text:fmt(t)+'–'+fmt(t+m)}),h('td',{class:'m',text:m+' นาที'}));
+    rows.appendChild(tr); t+=m;
+  });
+  var over=t-toMin('16:30'), v=$('#verdict');
+  v.className='verdict'+(over>0?' bad':'');
+  v.textContent= over>0 ? 'จบ '+fmt(t)+' เกินเวลา '+over+' นาที · ลองย่อช่วงด้านซ้าย' : (over===0?'จบ '+fmt(t)+' ตรงเวลา 16:30':'จบ '+fmt(t)+' เร็วกว่ากำหนด '+(-over)+' นาที');
+}
+function autoFit(){
+  var late=+$('#late').value, need=late; CUTABLE.forEach(function(id){cutOn[id]=false});
+  for(var i=0;i<CUTABLE.length && need>0;i++){cutOn[CUTABLE[i]]=true;need-=5}
+  $$('#cuts input').forEach(function(x){x.checked=!!cutOn[x.getAttribute('data-id')]});
+  simulate();
+}
+
+/* call mode */
+var cur=0, tmLeft=1800, tmInt=null;
+function renderStage(){
+  var t=TOP3[cur];
+  $('#stPn').textContent=t.pn+' · '+(cur+1)+' / '+TOP3.length;
+  $('#stH').textContent=t.h; $('#stBn').textContent=t.bn; $('#stP').textContent=t.p; $('#stS').textContent=t.s;
+}
+function renderQs(){
+  var u=$('#qs'); u.innerHTML=''; var saved={}; try{saved=JSON.parse(ls('f4hr-qs')||'{}')}catch(e){}
+  QS.forEach(function(q,i){
+    var inp=h('input',{type:'checkbox'}); inp.checked=!!saved[i];
+    inp.addEventListener('change',function(){saved[i]=inp.checked;ls('f4hr-qs',JSON.stringify(saved))});
+    u.appendChild(h('li',{},h('label',{},inp,h('span',{text:(i+1)+'. '+q}))));
+  });
+}
+function tmShow(){var m=Math.floor(tmLeft/60),s=tmLeft%60;$('#tmr').textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s}
+function tmToggle(){ if(tmInt){clearInterval(tmInt);tmInt=null;return} tmInt=setInterval(function(){ if(tmLeft>0){tmLeft--;tmShow()} else {clearInterval(tmInt);tmInt=null} },1000)}
+
+/* pillars etc */
+function renderPillars(){
+  var g=$('#pils'); g.innerHTML='';
+  PILS.forEach(function(p){
+    var nd=h('div',{class:'nodes'}); p.nd.forEach(function(n){nd.appendChild(h('span',{text:n}))});
+    var dl=h('dl',{},h('dt',{text:'เวลา'}),h('dd',{text:p.tl}),h('dt',{text:'เจ้าภาพ'}),h('dd',{text:p.ow}),h('dt',{text:'ตัวชี้วัด'}),h('dd',{text:p.kp}));
+    var card=h('article',{class:'pil'},h('div',{class:'pn',text:'เสาหลัก '+p.n}),h('h3',{text:p.t}),h('p',{class:'sb',text:p.s}),dl,nd);
+    if(p.fl) card.appendChild(h('div',{class:'flag',style:'margin-top:10px',text:p.fl}));
+    g.appendChild(card);
+  });
+  var t=$('#tpls'); t.innerHTML='';
+  TPLS.forEach(function(x){var ul=h('ul');x.li.forEach(function(l){ul.appendChild(h('li',{text:l}))});t.appendChild(h('div',{},h('h4',{text:x.t}),ul))});
+  var ph=$('#phs'); ph.innerHTML='';
+  PHS.forEach(function(x){var ul=h('ul');x.li.forEach(function(l){ul.appendChild(h('li',{text:l}))});ph.appendChild(h('div',{},h('div',{class:'pt',text:x.p}),h('h4',{text:x.t}),ul))});
+}
+function renderVerify(){
+  var c=$('#cav'); c.innerHTML='';
+  CAV.forEach(function(x){c.appendChild(h('li',{},h('span',{class:'ft',text:x[0]}),document.createTextNode(x[1])))});
+  var k=$('#chk'); k.innerHTML=''; var saved={}; try{saved=JSON.parse(ls('f4hr-v17')||'{}')}catch(e){}
+  V17.forEach(function(v,i){
+    var inp=h('input',{type:'checkbox'}); inp.checked=!!saved[v[0]];
+    inp.addEventListener('change',function(){saved[v[0]]=inp.checked;ls('f4hr-v17',JSON.stringify(saved));prog()});
+    k.appendChild(h('label',{},inp,h('code',{text:v[0]}),h('span',{text:v[1]+' — SCGP ต้องยืนยัน'})));
+  });
+  prog();
+}
+function prog(){var n=$$('#chk input:checked').length;$('#prog').textContent='ยืนยันแล้ว '+n+' / 17 (ตามเอกสารต้นทาง เริ่มที่ 0 / 17)'}
+
+/* ===================== EDIT MODE ===================== */
+var BASE={}; try{BASE=JSON.parse($('#edits-json').textContent||'{}')}catch(e){BASE={}}
+var DKEY='f4hr-edits-v1', draft={}; if(!VIEW){ try{draft=JSON.parse(ls(DKEY)||'{}')}catch(e){draft={}} }
+var EDITS=Object.assign({},BASE,draft);
+function clean(html){
+  var t=document.createElement('div'); t.innerHTML=html;
+  (function walk(n){ Array.prototype.slice.call(n.childNodes).forEach(function(c){
+    if(c.nodeType===1){ var tg=c.tagName; if(tg==='EM'||tg==='B'||tg==='STRONG'||tg==='BR'){ while(c.attributes.length)c.removeAttribute(c.attributes[0].name); walk(c);} else { walk(c); while(c.firstChild)n.insertBefore(c.firstChild,c); n.removeChild(c);} }
+    else if(c.nodeType!==3) n.removeChild(c);
+  });})(t);
+  return t.innerHTML;
+}
+var EDSEL='main h1,main h2,main h3,main h4,main p,main li,main td,main th,main dd,main dt,main .tx,main .src,main .kick,main .tm,main .lbl,footer p,footer h4';
+function editables(){
+  return $$(EDSEL).filter(function(el){
+    if(el.closest('button,summary,.tlbar,.chips,.ticks,.chain button,label,#simRows')) return false;
+    if(el.querySelector('div,p,ul,li,h3,h4,table,button,input,small,span.big,details')&&!el.classList.contains('tx')) return false;
+    return true;
+  });
+}
+function markEditable(){
+  editables().forEach(function(el,idx){ el.classList.add('ed'); el.setAttribute('data-e',String(idx)); });
+  $$('.ed').forEach(function(el){ var k=el.getAttribute('data-e'); if(EDITS[k]!=null){ el.innerHTML=clean(EDITS[k]); } });
+  if(VIEW){ $$('.ed').forEach(function(el){ el.classList.remove('ed'); el.removeAttribute('data-e'); }); }
+}
+var editing=false;
+function setEditing(on){
+  if(VIEW){editing=false;return}
+  editing=on; document.body.classList.toggle('editing',on);
+  var be=$('#bEdit'); if(be) be.classList.toggle('on',on);
+  $$('.ed').forEach(function(el){ if(on)el.setAttribute('contenteditable','true'); else el.removeAttribute('contenteditable'); });
+  var bar=$('#ebar'); if(on&&!bar){
+    bar=h('div',{class:'ebar',id:'ebar'},h('span',{text:'โหมดแก้ข้อความ · คลิกข้อความแล้วพิมพ์ได้ (บันทึกอัตโนมัติในเครื่อง)'}),
+      h('button',{type:'button',id:'ebReset',text:'ล้างการแก้ไข'}),h('button',{type:'button',id:'ebDone',text:'เสร็จ'}));
+    document.body.appendChild(bar);
+    $('#ebDone').addEventListener('click',function(){setEditing(false)});
+    $('#ebReset').addEventListener('click',function(){ if(confirm('ล้างการแก้ไขทั้งหมดและโหลดหน้าใหม่?')){ draft={}; ls(DKEY,'{}'); location.reload(); } });
+  } else if(!on&&bar){bar.remove()}
+}
+document.addEventListener('input',function(e){
+  var el=e.target.closest&&e.target.closest('.ed'); if(!el||!editing)return;
+  var k=el.getAttribute('data-e'); draft[k]=clean(el.innerHTML); EDITS[k]=draft[k]; ls(DKEY,JSON.stringify(draft));
+});
+document.addEventListener('paste',function(e){ var el=e.target.closest&&e.target.closest('.ed'); if(!el||!editing)return; e.preventDefault(); var t=(e.clipboardData||window.clipboardData).getData('text/plain'); document.execCommand('insertText',false,t); });
+
+/* ===================== TOAST + SAVE ===================== */
+var toastT; function toast(m){var t=$('#toast'); if(!t){t=h('div',{class:'toast',id:'toast',role:'status'});document.body.appendChild(t)} t.textContent=m; t.classList.add('on'); clearTimeout(toastT); toastT=setTimeout(function(){t.classList.remove('on')},3800)}
+function saveFile(name,data,mime){
+  var blob=(data instanceof Blob)?data:new Blob([data],{type:mime});
+  var dlp=(window.claude&&window.claude.use)?window.claude.use('downloads'):Promise.resolve(null);
+  return Promise.race([dlp,new Promise(function(r){setTimeout(function(){r(null)},2500)})]).catch(function(){return null}).then(function(dl){
+    if(dl){ return dl.save({filename:name,data:blob}).then(function(){toast('บันทึกแล้ว: '+name)}).catch(function(e){ if(e&&e.code==='declined'){toast('ยกเลิกการบันทึก');return} return anchorSave(); }); }
+    return anchorSave();
+  });
+  function anchorSave(){
+    try{ var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){URL.revokeObjectURL(a.href)},4000); toast('ส่งคำสั่งดาวน์โหลดแล้ว: '+name); }
+    catch(e){ toast('หน้านี้ดาวน์โหลดไม่ได้ ให้เปิดไฟล์ .html ที่ส่งให้แทน'); }
+  }
+}
+function loadScript(src){return new Promise(function(res,rej){var s=document.createElement('script');s.src=src;s.onload=res;s.onerror=function(){rej(new Error('load '+src))};document.head.appendChild(s)})}
+
+/* ===================== EXPORT ===================== */
+function viewDetach(o,fn){
+  /* จำลองสถานะของไฟล์ส่งออก: ถอดส่วนที่ไม่เอาออกชั่วคราว เพื่อคำนวณลำดับข้อความที่แก้ไขได้ให้ตรงกับไฟล์ใหม่ */
+  var sel=['#verify']; if(!o.call) sel.push('#call'); if(!o.sim) sel.push('.sim'); if(!o.int) sel.push('.int');
+  var held=[];
+  $$(sel.join(',')).forEach(function(n){ var ph=document.createComment('x'); n.parentNode.replaceChild(ph,n); held.push([ph,n]); });
+  try{ return fn(); } finally{ held.reverse().forEach(function(p){ p[0].parentNode.replaceChild(p[1],p[0]); }); }
+}
+function buildHTML(o){
+  o=o||{mode:'edit'}; var view=o.mode==='view';
+  setEditing(false);
+  $$('[data-count]').forEach(function(el){el.textContent=(el.getAttribute('data-pre')||'')+el.getAttribute('data-count')+(el.getAttribute('data-suf')||'')});
+  var E2=null;
+  if(view){ E2={}; viewDetach(o,function(){ editables().forEach(function(el,i){ var k=el.getAttribute('data-e'); if(k!=null&&EDITS[k]!=null) E2[String(i)]=EDITS[k]; }); }); }
+  var clone=document.documentElement.cloneNode(true);
+  $$('[data-render]',clone).forEach(function(n){n.innerHTML=''});
+  ['#ebar','#toast','#xp'].forEach(function(s){var n=$(s,clone); if(n)n.remove()});
+  $$('[contenteditable]',clone).forEach(function(n){n.removeAttribute('contenteditable')});
+  $$('.ed',clone).forEach(function(n){n.classList.remove('ed')});
+  $$('[data-g],.bars i',clone).forEach(function(n){n.removeAttribute('style')});
+  clone.querySelector('body').className='';
+  var ej=$('#edits-json',clone); ej.textContent=JSON.stringify(view?E2:EDITS).replace(/</g,'\\u003c');
+  /* edits keyed by data-e: re-numbered on load, so strip data-e from the static markup */
+  $$('[data-e]',clone).forEach(function(n){n.removeAttribute('data-e')});
+  if(view){
+    clone.setAttribute('data-mode','view'); clone.setAttribute('data-int',o.int?'1':'0');
+    var rm=['#verify','a[href="#verify"]','#bEdit','#bHtml'];
+    if(!o.call) rm.push('#call','a[href="#call"]');
+    if(!o.sim) rm.push('.sim');
+    rm.forEach(function(q){ $$(q,clone).forEach(function(n){n.remove()}); });
+    /* ตัดข้อมูลของส่วนที่เอาออก ไม่ให้ค้างอยู่ใน source ของไฟล์ */
+    $$('script',clone).forEach(function(n){
+      if(n.id||n.src||n.textContent.indexOf('var STOPS=')<0) return;
+      var t=n.textContent;
+      t=t.replace(/var CAV=\[[\s\S]*?\n\];/,'var CAV=[];').replace(/var V17=\[[\s\S]*?\n\];/,'var V17=[];');
+      if(!o.call) t=t.replace(/var TOP3=\[[\s\S]*?\n\];/,'var TOP3=[];').replace(/var QS=\[[^\n]*\];/,'var QS=[];');
+      if(!o.int) t=t.replace(/tip:'[^']*',/g,'');
+      n.textContent=t;
+    });
+    (function strip(n){ Array.prototype.slice.call(n.childNodes).forEach(function(c){ if(c.nodeType===8) n.removeChild(c); else if(c.nodeType===1) strip(c); }); })(clone);
+  } else { clone.removeAttribute('data-mode'); clone.removeAttribute('data-int'); }
+  return '<!DOCTYPE html>\n'+clone.outerHTML;
+}
+function openExport(){
+  if($('#xp')) return;
+  function lab(id,t,c){var i=h('input',{type:'checkbox',id:id}); i.checked=c; return h('label',{},i,h('span',{text:t}))}
+  function esc(e){ if(e.key==='Escape') close(); }
+  function close(){ var x=$('#xp'); if(x) x.remove(); document.removeEventListener('keydown',esc); }
+  function go(getOpts,name){ return function(){
+    var o=getOpts(); close();
+    try{ saveFile(name,buildHTML(o),'text/html;charset=utf-8'); }catch(e){ toast('สร้าง HTML ไม่สำเร็จ: '+e.message); }
+  }; }
+  var bV=h('button',{type:'button',class:'pri',text:'ส่งออกไฟล์สำหรับทีม HR'});
+  var bE=h('button',{type:'button',text:'ส่งออกไฟล์ต้นฉบับ (ยังแก้ข้อความต่อได้)'});
+  var bX=h('button',{type:'button',text:'ยกเลิก'});
+  bV.addEventListener('click',go(function(){return {mode:'view',call:$('#xCall').checked,sim:$('#xSim').checked,int:$('#xInt').checked}},'Re-architecting-HR-2027-view.html'));
+  bE.addEventListener('click',go(function(){return {mode:'edit'}},'Re-architecting-HR-2027-editable.html'));
+  bX.addEventListener('click',close);
+  var box=h('div',{class:'bx',role:'dialog','aria-modal':'true','aria-label':'ส่งออก HTML'},
+    h('h3',{text:'ส่งออก HTML'}),
+    h('p',{class:'nt',html:'ไฟล์สำหรับทีม HR <b>ไม่มีโหมดแก้ข้อความ ไม่มีปุ่มส่งออก HTML และไม่มีส่วน "เช็ก'+'ก่อนขึ้นเวที"</b> ข้อความที่แก้ไว้แล้วจะถูกฝังลงในไฟล์ ส่วนด้านล่างเลือกได้:'}),
+    lab('xCall','รวมส่วน "โหมดคอลบรีฟ"',true),
+    lab('xSim','รวมตัวจำลองเวลา 120 นาที',true),
+    lab('xInt','รวมโน้ตผู้บรรยายและธง "ไม่พบลิงก์ต้นทาง" บนการ์ด',false),
+    h('div',{class:'row'},bV,bE,bX));
+  var ov=h('div',{class:'xp',id:'xp'},box);
+  ov.addEventListener('click',function(e){ if(e.target===ov) close(); });
+  document.addEventListener('keydown',esc);
+  document.body.appendChild(ov); bV.focus();
+}
+function exportPDF(){
+  var b=$('#bPdf'); b.disabled=true; toast('กำลังสร้าง PDF… ใช้เวลาประมาณครึ่งนาที');
+  var wasEd=editing; setEditing(false);
+  document.body.classList.add('exporting');
+  $$('#details .detail').forEach(function(d){d.classList.add('on')});
+  $$('#cards .card').forEach(function(c){c.hidden=false});
+  $$('#cards details').forEach(function(d){d.open=true});
+  $$('[data-count]').forEach(function(el){el.textContent=(el.getAttribute('data-pre')||'')+el.getAttribute('data-count')+(el.getAttribute('data-suf')||'')});
+  $$('.bars i').forEach(function(i){var w=+i.getAttribute('data-w'),mx=+(i.getAttribute('data-max')||50);i.style.width=Math.min(100,w/mx*100)+'%'});
+  var p=Promise.resolve();
+  if(!window.html2canvas) p=p.then(function(){return loadScript('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js')});
+  if(!(window.jspdf&&window.jspdf.jsPDF)) p=p.then(function(){return loadScript('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js')});
+  p.then(function(){
+    var secs=$$('main > section'), pdf=null, chain=Promise.resolve();
+    secs.forEach(function(sec){
+      chain=chain.then(function(){return window.html2canvas(sec,{scale:1.2,backgroundColor:null,useCORS:true,windowWidth:1200,ignoreElements:function(e){return e.id==='flow'}})}).then(function(cv){
+        var w=cv.width,hh=cv.height, o=w>hh?'l':'p';
+        if(!pdf) pdf=new window.jspdf.jsPDF({orientation:o,unit:'px',format:[w,hh],hotfixes:['px_scaling']}); else pdf.addPage([w,hh],o);
+        pdf.addImage(cv.toDataURL('image/jpeg',0.88),'JPEG',0,0,w,hh);
+      });
+    });
+    return chain.then(function(){return pdf.output('blob')});
+  }).then(function(blob){return saveFile('Re-architecting-HR-2027-present.pdf',blob,'application/pdf')})
+  .catch(function(e){toast('สร้าง PDF ไม่สำเร็จ: '+(e&&e.message||e)+' · ลองใช้ปุ่ม HTML แทน')})
+  .then(function(){
+    document.body.classList.remove('exporting'); b.disabled=false;
+    $$('#details .detail').forEach(function(d){d.classList.toggle('on',+d.getAttribute('data-i')===selSeg)});
+    setFilter(filter); $$('#cards details').forEach(function(d){d.open=false});
+    $$('.bars i').forEach(function(i){i.style.width=''});
+    showBars();
+    if(wasEd) setEditing(true);
+  });
+}
+
+/* ===================== MOTION ===================== */
+function showBars(){ $$('.bars i').forEach(function(i){var w=+i.getAttribute('data-w'),mx=+(i.getAttribute('data-max')||50);i.style.width=Math.min(100,w/mx*100)+'%'}) }
+function initBars(){
+  $$('.bars i').forEach(function(i){
+    var w=+i.getAttribute('data-w'),mx=+(i.getAttribute('data-max')||50),to=Math.min(100,w/mx*100);
+    i.style.width='0%';
+    window.gsap.to(i,{width:to+'%',duration:1.1,ease:'power3.out',scrollTrigger:{trigger:i,start:'top 92%',once:true}});
+  });
+}
+function initMotion(){
+  if(!window.gsap||RM){ showBars(); return; }
+  try{
+    window.gsap.registerPlugin(window.ScrollTrigger);
+    $$('.rv').forEach(function(el){
+      if(el.closest('.hero')) { window.gsap.from(el,{y:28,opacity:0,duration:.9,ease:'power3.out',delay:.1}); return; }
+      window.gsap.from(el,{y:30,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}});
+    });
+    $$('[data-count]').forEach(function(el){
+      var to=+el.getAttribute('data-count'),pre=el.getAttribute('data-pre')||'',suf=el.getAttribute('data-suf')||'',o={v:0};
+      window.gsap.to(o,{v:to,duration:1.6,ease:'power2.out',delay:.5,onUpdate:function(){el.textContent=pre+Math.round(o.v)+suf}});
+    });
+    initBars();
+  }catch(e){ showBars(); }
+}
+function initFlow(){
+  var cv=$('#flow'); if(!cv)return; var ctx=cv.getContext('2d'); if(!ctx)return;
+  var W,H,dpr=Math.min(2,window.devicePixelRatio||1),P=[],N=110,t=0,raf;
+  function size(){var r=cv.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#14130f';ctx.fillRect(0,0,W,H)}
+  function seed(){P=[];for(var i=0;i<N;i++)P.push({x:Math.random()*W,y:Math.random()*H,a:Math.random()*40})}
+  function ang(x,y){return Math.sin(x*.0042+t*.25)*1.9+Math.cos(y*.0051-t*.2)*1.9}
+  function step(){
+    ctx.fillStyle='rgba(20,19,15,.07)';ctx.fillRect(0,0,W,H);
+    for(var i=0;i<P.length;i++){var p=P[i],a=ang(p.x,p.y),nx=p.x+Math.cos(a)*1.6,ny=p.y+Math.sin(a)*1.6;
+      ctx.strokeStyle=(i%5===0)?'rgba(196,54,28,.55)':'rgba(166,159,144,.28)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(nx,ny);ctx.stroke();
+      p.x=nx;p.y=ny;p.a++; if(p.x<0||p.x>W||p.y<0||p.y>H||p.a>260){p.x=Math.random()*W;p.y=Math.random()*H;p.a=0}}
+    t+=.008; raf=requestAnimationFrame(step);
+  }
+  size();seed();
+  if(RM){ for(var k=0;k<160;k++){step();cancelAnimationFrame(raf)} return }
+  step();
+  window.addEventListener('resize',function(){cancelAnimationFrame(raf);size();seed();step()});
+  document.addEventListener('visibilitychange',function(){ if(document.hidden)cancelAnimationFrame(raf); else{cancelAnimationFrame(raf);step()} });
+}
+function initNav(){
+  var links=$$('#nav a'), secs=links.map(function(a){return $(a.getAttribute('href'))});
+  function upd(){var y=window.scrollY+120,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
+  window.addEventListener('scroll',upd,{passive:true});upd();
+}
+
+/* ===================== BOOT ===================== */
+[renderChain,renderChips,renderCards,renderRos,renderCuts,simulate,renderStage,renderQs,tmShow,renderPillars,renderVerify].forEach(safe);
+setFilter(-1); markEditable();
+on('#late','input',simulate);
+on('#autoFit','click',autoFit);
+on('#simReset','click',function(){$('#late').value=0;cutOn={};$$('#cuts input').forEach(function(x){x.checked=false});simulate()});
+on('#stPrev','click',function(){cur=(cur+TOP3.length-1)%TOP3.length;renderStage()});
+on('#stNext','click',function(){cur=(cur+1)%TOP3.length;renderStage()});
+on('#stage','keydown',function(e){if(e.key==='ArrowRight'){cur=(cur+1)%TOP3.length;renderStage()}else if(e.key==='ArrowLeft'){cur=(cur+TOP3.length-1)%TOP3.length;renderStage()}});
+on('#tmGo','click',tmToggle);
+on('#tmRe','click',function(){if(tmInt){clearInterval(tmInt);tmInt=null}tmLeft=1800;tmShow()});
+on('#bEdit','click',function(){setEditing(!editing)});
+on('#bPdf','click',exportPDF);
+on('#bHtml','click',openExport);
+initNav(); initFlow();
+if(document.readyState==='complete') initMotion(); else window.addEventListener('load',initMotion);
+})();
+</script>
+
+
+</body></html>
